@@ -1,0 +1,591 @@
+{
+ "calcein": [
+  {
+   "file": "calcein_negative_01.jpg",
+   "truth": "negative",
+   "L": 128.0,
+   "a_star": 4.0,
+   "b_star": 21.0,
+   "hue_lab": 79.2157021324374,
+   "chroma_lab": 21.37755832643195,
+   "rgb": [
+    138.0,
+    116.0,
+    78.0
+   ],
+   "n_pixels": 118
+  },
+  {
+   "file": "calcein_negative_02.jpg",
+   "truth": "negative",
+   "L": 122.0,
+   "a_star": 4.0,
+   "b_star": 21.0,
+   "hue_lab": 79.2157021324374,
+   "chroma_lab": 21.37755832643195,
+   "rgb": [
+    132.5,
+    110.0,
+    76.5
+   ],
+   "n_pixels": 122
+  },
+  {
+   "file": "calcein_negative_03.jpg",
+   "truth": "negative",
+   "L": 113.5,
+   "a_star": 5.0,
+   "b_star": 23.0,
+   "hue_lab": 77.7352262721076,
+   "chroma_lab": 23.53720459187964,
+   "rgb": [
+    125.5,
+    101.0,
+    63.0
+   ],
+   "n_pixels": 176
+  },
+  {
+   "file": "calcein_negative_04.jpg",
+   "truth": "negative",
+   "L": 112.0,
+   "a_star": 6.0,
+   "b_star": 22.0,
+   "hue_lab": 74.74488129694222,
+   "chroma_lab": 22.80350850198276,
+   "rgb": [
+    121.0,
+    99.0,
+    61.0
+   ],
+   "n_pixels": 207
+  },
+  {
+   "file": "calcein_negative_05.jpg",
+   "truth": "negative",
+   "L": 119.5,
+   "a_star": 6.0,
+   "b_star": 22.0,
+   "hue_lab": 74.74488129694222,
+   "chroma_lab": 22.80350850198276,
+   "rgb": [
+    131.0,
+    106.0,
+    69.0
+   ],
+   "n_pixels": 124
+  },
+  {
+   "file": "calcein_negative_06.jpg",
+   "truth": "negative",
+   "L": 114.0,
+   "a_star": 5.0,
+   "b_star": 23.0,
+   "hue_lab": 77.7352262721076,
+   "chroma_lab": 23.53720459187964,
+   "rgb": [
+    128.0,
+    102.5,
+    64.0
+   ],
+   "n_pixels": 176
+  },
+  {
+   "file": "calcein_negative_07.jpg",
+   "truth": "negative",
+   "L": 117.0,
+   "a_star": 6.0,
+   "b_star": 23.0,
+   "hue_lab": 75.37912601136834,
+   "chroma_lab": 23.769728648009426,
+   "rgb": [
+    131.5,
+    103.5,
+    65.5
+   ],
+   "n_pixels": 124
+  },
+  {
+   "file": "calcein_positive_01.jpg",
+   "truth": "positive",
+   "L": 158.0,
+   "a_star": -29.0,
+   "b_star": 25.0,
+   "hue_lab": 139.23639479905884,
+   "chroma_lab": 38.28837943815329,
+   "rgb": [
+    109.0,
+    162.0,
+    104.0
+   ],
+   "n_pixels": 87
+  },
+  {
+   "file": "calcein_positive_02.jpg",
+   "truth": "positive",
+   "L": 156.0,
+   "a_star": -26.0,
+   "b_star": 20.0,
+   "hue_lab": 142.43140797117252,
+   "chroma_lab": 32.802438933713454,
+   "rgb": [
+    108.0,
+    159.0,
+    110.0
+   ],
+   "n_pixels": 57
+  },
+  {
+   "file": "calcein_positive_03.jpg",
+   "truth": "positive",
+   "L": 139.0,
+   "a_star": -9.0,
+   "b_star": 30.0,
+   "hue_lab": 106.69924423399362,
+   "chroma_lab": 31.32091952673165,
+   "rgb": [
+    132.0,
+    133.0,
+    62.0
+   ],
+   "n_pixels": 221
+  },
+  {
+   "file": "calcein_positive_04.jpg",
+   "truth": "positive",
+   "L": 166.5,
+   "a_star": -36.0,
+   "b_star": 44.5,
+   "hue_lab": 128.97246970447875,
+   "chroma_lab": 57.23853597009623,
+   "rgb": [
+    110.0,
+    175.0,
+    68.5
+   ],
+   "n_pixels": 102
+  },
+  {
+   "file": "calcein_positive_05.jpg",
+   "truth": "positive",
+   "L": 147.0,
+   "a_star": -20.0,
+   "b_star": 29.0,
+   "hue_lab": 124.59228868750995,
+   "chroma_lab": 35.22782990761707,
+   "rgb": [
+    118.0,
+    147.0,
+    84.0
+   ],
+   "n_pixels": 93
+  },
+  {
+   "file": "calcein_positive_06.jpg",
+   "truth": "positive",
+   "L": 164.0,
+   "a_star": -31.0,
+   "b_star": 36.0,
+   "hue_lab": 130.7321066997092,
+   "chroma_lab": 47.50789408087881,
+   "rgb": [
+    117.0,
+    169.0,
+    86.5
+   ],
+   "n_pixels": 140
+  },
+  {
+   "file": "calcein_positive_07.jpg",
+   "truth": "positive",
+   "L": 165.0,
+   "a_star": -34.0,
+   "b_star": 40.0,
+   "hue_lab": 130.36453657309735,
+   "chroma_lab": 52.49761899362675,
+   "rgb": [
+    113.5,
+    172.0,
+    78.0
+   ],
+   "n_pixels": 140
+  },
+  {
+   "file": "calcein_positive_08.jpg",
+   "truth": "positive",
+   "L": 165.0,
+   "a_star": -33.0,
+   "b_star": 31.0,
+   "hue_lab": 136.78991060824606,
+   "chroma_lab": 45.27692569068709,
+   "rgb": [
+    110.0,
+    172.0,
+    93.5
+   ],
+   "n_pixels": 110
+  },
+  {
+   "file": "calcein_positive_09.jpg",
+   "truth": "positive",
+   "L": 164.0,
+   "a_star": -31.0,
+   "b_star": 35.0,
+   "hue_lab": 131.53177074108288,
+   "chroma_lab": 46.75467891024384,
+   "rgb": [
+    117.0,
+    170.0,
+    90.0
+   ],
+   "n_pixels": 145
+  },
+  {
+   "file": "calcein_positive_10.jpg",
+   "truth": "positive",
+   "L": 165.0,
+   "a_star": -34.0,
+   "b_star": 40.5,
+   "hue_lab": 130.01366622876452,
+   "chroma_lab": 52.87958017987662,
+   "rgb": [
+    114.0,
+    172.0,
+    79.0
+   ],
+   "n_pixels": 146
+  }
+ ],
+ "xylenol": [
+  {
+   "file": "xylenol_negative_01.jpg",
+   "truth": "negative",
+   "L": 145.5,
+   "a_star": 10.0,
+   "b_star": 11.0,
+   "hue_lab": 47.72631099390627,
+   "chroma_lab": 14.866068747318506,
+   "rgb": [
+    162.0,
+    130.0,
+    118.5
+   ],
+   "n_pixels": 82
+  },
+  {
+   "file": "xylenol_negative_02.jpg",
+   "truth": "negative",
+   "L": 146.0,
+   "a_star": 10.0,
+   "b_star": 11.0,
+   "hue_lab": 47.72631099390627,
+   "chroma_lab": 14.866068747318506,
+   "rgb": [
+    161.0,
+    131.0,
+    117.0
+   ],
+   "n_pixels": 81
+  },
+  {
+   "file": "xylenol_negative_03.jpg",
+   "truth": "negative",
+   "L": 132.0,
+   "a_star": 21.0,
+   "b_star": 8.0,
+   "hue_lab": 20.854458039578347,
+   "chroma_lab": 22.47220505424423,
+   "rgb": [
+    161.0,
+    109.0,
+    110.0
+   ],
+   "n_pixels": 259
+  },
+  {
+   "file": "xylenol_negative_04.jpg",
+   "truth": "negative",
+   "L": 134.0,
+   "a_star": 24.0,
+   "b_star": 7.0,
+   "hue_lab": 16.26020470831196,
+   "chroma_lab": 25.0,
+   "rgb": [
+    169.0,
+    109.0,
+    114.0
+   ],
+   "n_pixels": 223
+  },
+  {
+   "file": "xylenol_negative_05.jpg",
+   "truth": "negative",
+   "L": 137.0,
+   "a_star": 24.0,
+   "b_star": 7.0,
+   "hue_lab": 16.26020470831196,
+   "chroma_lab": 25.0,
+   "rgb": [
+    171.0,
+    112.5,
+    118.0
+   ],
+   "n_pixels": 230
+  },
+  {
+   "file": "xylenol_negative_06.jpg",
+   "truth": "negative",
+   "L": 147.0,
+   "a_star": 10.0,
+   "b_star": 11.0,
+   "hue_lab": 47.72631099390627,
+   "chroma_lab": 14.866068747318506,
+   "rgb": [
+    162.0,
+    132.0,
+    120.0
+   ],
+   "n_pixels": 83
+  },
+  {
+   "file": "xylenol_positive_01.jpg",
+   "truth": "positive",
+   "L": 174.0,
+   "a_star": -3.0,
+   "b_star": 43.5,
+   "hue_lab": 93.94518622903756,
+   "chroma_lab": 43.603325561245896,
+   "rgb": [
+    187.0,
+    165.0,
+    83.5
+   ],
+   "n_pixels": 128
+  },
+  {
+   "file": "xylenol_positive_02.jpg",
+   "truth": "positive",
+   "L": 175.0,
+   "a_star": -4.0,
+   "b_star": 39.0,
+   "hue_lab": 95.85601358542897,
+   "chroma_lab": 39.20459156782532,
+   "rgb": [
+    184.0,
+    167.0,
+    91.0
+   ],
+   "n_pixels": 139
+  },
+  {
+   "file": "xylenol_positive_03.jpg",
+   "truth": "positive",
+   "L": 172.0,
+   "a_star": -5.0,
+   "b_star": 39.0,
+   "hue_lab": 97.30575953331083,
+   "chroma_lab": 39.319206502675,
+   "rgb": [
+    181.0,
+    165.0,
+    92.0
+   ],
+   "n_pixels": 131
+  },
+  {
+   "file": "xylenol_positive_04.jpg",
+   "truth": "positive",
+   "L": 172.0,
+   "a_star": -3.0,
+   "b_star": 32.0,
+   "hue_lab": 95.35582504285519,
+   "chroma_lab": 32.14031735997639,
+   "rgb": [
+    179.0,
+    164.0,
+    105.0
+   ],
+   "n_pixels": 135
+  },
+  {
+   "file": "xylenol_positive_05.jpg",
+   "truth": "positive",
+   "L": 170.0,
+   "a_star": -5.0,
+   "b_star": 28.0,
+   "hue_lab": 100.12467165539782,
+   "chroma_lab": 28.442925306655784,
+   "rgb": [
+    173.5,
+    163.0,
+    108.0
+   ],
+   "n_pixels": 114
+  },
+  {
+   "file": "xylenol_positive_06.jpg",
+   "truth": "positive",
+   "L": 161.0,
+   "a_star": -4.0,
+   "b_star": 39.0,
+   "hue_lab": 95.85601358542897,
+   "chroma_lab": 39.20459156782532,
+   "rgb": [
+    169.0,
+    153.0,
+    80.0
+   ],
+   "n_pixels": 136
+  },
+  {
+   "file": "xylenol_positive_07.jpg",
+   "truth": "positive",
+   "L": 160.0,
+   "a_star": -2.0,
+   "b_star": 25.0,
+   "hue_lab": 94.57392125990086,
+   "chroma_lab": 25.079872407968907,
+   "rgb": [
+    164.0,
+    151.0,
+    105.0
+   ],
+   "n_pixels": 199
+  },
+  {
+   "file": "xylenol_positive_08.jpg",
+   "truth": "positive",
+   "L": 174.0,
+   "a_star": -3.0,
+   "b_star": 43.0,
+   "hue_lab": 93.99091309842979,
+   "chroma_lab": 43.104524124504614,
+   "rgb": [
+    188.0,
+    165.0,
+    85.0
+   ],
+   "n_pixels": 131
+  },
+  {
+   "file": "xylenol_positive_09.jpg",
+   "truth": "positive",
+   "L": 149.0,
+   "a_star": 5.0,
+   "b_star": 17.0,
+   "hue_lab": 73.61045966596522,
+   "chroma_lab": 17.72004514666935,
+   "rgb": [
+    159.5,
+    136.0,
+    109.0
+   ],
+   "n_pixels": 114
+  },
+  {
+   "file": "xylenol_positive_10.jpg",
+   "truth": "positive",
+   "L": 176.0,
+   "a_star": -4.0,
+   "b_star": 41.0,
+   "hue_lab": 95.5721978039638,
+   "chroma_lab": 41.19465984809196,
+   "rgb": [
+    187.0,
+    168.0,
+    91.0
+   ],
+   "n_pixels": 149
+  },
+  {
+   "file": "xylenol_positive_11.jpg",
+   "truth": "positive",
+   "L": 182.0,
+   "a_star": -3.0,
+   "b_star": 38.0,
+   "hue_lab": 94.51398845800126,
+   "chroma_lab": 38.118237105091836,
+   "rgb": [
+    193.0,
+    176.0,
+    102.0
+   ],
+   "n_pixels": 149
+  },
+  {
+   "file": "xylenol_positive_12.jpg",
+   "truth": "positive",
+   "L": 168.0,
+   "a_star": -3.0,
+   "b_star": 44.0,
+   "hue_lab": 93.9004937423819,
+   "chroma_lab": 44.10215414239989,
+   "rgb": [
+    181.0,
+    158.5,
+    75.5
+   ],
+   "n_pixels": 154
+  },
+  {
+   "file": "xylenol_positive_13.jpg",
+   "truth": "positive",
+   "L": 168.0,
+   "a_star": -3.0,
+   "b_star": 45.0,
+   "hue_lab": 93.81407483429037,
+   "chroma_lab": 45.09988913511872,
+   "rgb": [
+    179.0,
+    159.0,
+    74.0
+   ],
+   "n_pixels": 136
+  },
+  {
+   "file": "xylenol_positive_14.jpg",
+   "truth": "positive",
+   "L": 165.0,
+   "a_star": -4.0,
+   "b_star": 33.0,
+   "hue_lab": 96.91122711902469,
+   "chroma_lab": 33.24154027718932,
+   "rgb": [
+    171.0,
+    158.0,
+    96.0
+   ],
+   "n_pixels": 158
+  },
+  {
+   "file": "xylenol_positive_15.jpg",
+   "truth": "positive",
+   "L": 161.5,
+   "a_star": -4.0,
+   "b_star": 39.0,
+   "hue_lab": 95.85601358542897,
+   "chroma_lab": 39.20459156782532,
+   "rgb": [
+    170.5,
+    153.0,
+    82.0
+   ],
+   "n_pixels": 150
+  },
+  {
+   "file": "xylenol_positive_16.jpg",
+   "truth": "positive",
+   "L": 150.0,
+   "a_star": 3.0,
+   "b_star": 21.0,
+   "hue_lab": 81.86989764584403,
+   "chroma_lab": 21.213203435596427,
+   "rgb": [
+    162.0,
+    138.0,
+    104.0
+   ],
+   "n_pixels": 127
+  }
+ ]
+}

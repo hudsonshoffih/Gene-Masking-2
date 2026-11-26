@@ -1,0 +1,834 @@
+[
+ {
+  "img": "ompA-Sensitivity-paper",
+  "gt": "positive",
+  "wb": {
+   "L": 140.0,
+   "a_star": -5.0,
+   "b_star": -18.0,
+   "sat": 93.0
+  },
+  "raw": {
+   "L": 126.0,
+   "a_star": -4.0,
+   "b_star": -17.0,
+   "sat": 98.0
+  }
+ },
+ {
+  "img": "ompA-Sensitivity-paper",
+  "gt": "positive",
+  "wb": {
+   "L": 135.0,
+   "a_star": -4.0,
+   "b_star": -13.0,
+   "sat": 74.0
+  },
+  "raw": {
+   "L": 121.0,
+   "a_star": -3.0,
+   "b_star": -13.0,
+   "sat": 78.0
+  }
+ },
+ {
+  "img": "ompA-Sensitivity-paper",
+  "gt": "positive",
+  "wb": {
+   "L": 157.0,
+   "a_star": -5.0,
+   "b_star": -8.0,
+   "sat": 49.0
+  },
+  "raw": {
+   "L": 142.0,
+   "a_star": -5.0,
+   "b_star": -8.0,
+   "sat": 54.0
+  }
+ },
+ {
+  "img": "ompA-Sensitivity-paper",
+  "gt": "positive",
+  "wb": {
+   "L": 168.0,
+   "a_star": -5.0,
+   "b_star": -6.0,
+   "sat": 39.0
+  },
+  "raw": {
+   "L": 151.0,
+   "a_star": -4.0,
+   "b_star": -6.0,
+   "sat": 44.0
+  }
+ },
+ {
+  "img": "ompA-Sensitivity-paper",
+  "gt": "positive",
+  "wb": {
+   "L": 152.0,
+   "a_star": -3.0,
+   "b_star": -6.0,
+   "sat": 35.0
+  },
+  "raw": {
+   "L": 136.0,
+   "a_star": -3.0,
+   "b_star": -6.0,
+   "sat": 40.0
+  }
+ },
+ {
+  "img": "ompA-Sensitivity-paper",
+  "gt": "negative",
+  "wb": {
+   "L": 155.0,
+   "a_star": 9.0,
+   "b_star": -13.0,
+   "sat": 40.0
+  },
+  "raw": {
+   "L": 139.0,
+   "a_star": 8.0,
+   "b_star": -13.0,
+   "sat": 42.0
+  }
+ },
+ {
+  "img": "ompA-Sensitivity-paper",
+  "gt": "negative",
+  "wb": {
+   "L": 141.0,
+   "a_star": 6.0,
+   "b_star": -11.0,
+   "sat": 36.0
+  },
+  "raw": {
+   "L": 126.0,
+   "a_star": 5.0,
+   "b_star": -11.0,
+   "sat": 39.0
+  }
+ },
+ {
+  "img": "ompA-Sensitivity-paper",
+  "gt": "negative",
+  "wb": {
+   "L": 150.0,
+   "a_star": 6.0,
+   "b_star": -18.0,
+   "sat": 56.0
+  },
+  "raw": {
+   "L": 135.0,
+   "a_star": 5.0,
+   "b_star": -17.0,
+   "sat": 60.0
+  }
+ },
+ {
+  "img": "polA-Sensitivity-paper",
+  "gt": "positive",
+  "wb": {
+   "L": 160.0,
+   "a_star": -6.0,
+   "b_star": -6.0,
+   "sat": 43.0
+  },
+  "raw": {
+   "L": 140.0,
+   "a_star": -5.0,
+   "b_star": -6.0,
+   "sat": 45.0
+  }
+ },
+ {
+  "img": "polA-Sensitivity-paper",
+  "gt": "positive",
+  "wb": {
+   "L": 156.0,
+   "a_star": -5.0,
+   "b_star": -2.0,
+   "sat": 29.0
+  },
+  "raw": {
+   "L": 137.0,
+   "a_star": -5.0,
+   "b_star": -2.0,
+   "sat": 31.0
+  }
+ },
+ {
+  "img": "polA-Sensitivity-paper",
+  "gt": "positive",
+  "wb": {
+   "L": 151.0,
+   "a_star": -4.0,
+   "b_star": -7.0,
+   "sat": 42.0
+  },
+  "raw": {
+   "L": 133.0,
+   "a_star": -4.0,
+   "b_star": -6.0,
+   "sat": 45.0
+  }
+ },
+ {
+  "img": "polA-Sensitivity-paper",
+  "gt": "positive",
+  "wb": {
+   "L": 161.0,
+   "a_star": -3.0,
+   "b_star": -6.0,
+   "sat": 32.0
+  },
+  "raw": {
+   "L": 141.0,
+   "a_star": -3.0,
+   "b_star": -5.0,
+   "sat": 35.0
+  }
+ },
+ {
+  "img": "polA-Sensitivity-paper",
+  "gt": "negative",
+  "wb": {
+   "L": 167.0,
+   "a_star": 1.0,
+   "b_star": -5.0,
+   "sat": 18.0
+  },
+  "raw": {
+   "L": 147.0,
+   "a_star": 1.0,
+   "b_star": -5.0,
+   "sat": 21.0
+  }
+ },
+ {
+  "img": "polA-Sensitivity-paper",
+  "gt": "negative",
+  "wb": {
+   "L": 172.0,
+   "a_star": 3.0,
+   "b_star": -4.0,
+   "sat": 13.0
+  },
+  "raw": {
+   "L": 151.0,
+   "a_star": 3.0,
+   "b_star": -3.0,
+   "sat": 13.0
+  }
+ },
+ {
+  "img": "polA-Sensitivity-paper",
+  "gt": "negative",
+  "wb": {
+   "L": 158.0,
+   "a_star": 4.0,
+   "b_star": -6.0,
+   "sat": 19.0
+  },
+  "raw": {
+   "L": 138.0,
+   "a_star": 3.0,
+   "b_star": -6.0,
+   "sat": 19.0
+  }
+ },
+ {
+  "img": "polA-Sensitivity-paper",
+  "gt": "negative",
+  "wb": {
+   "L": 157.0,
+   "a_star": 4.0,
+   "b_star": -6.0,
+   "sat": 19.0
+  },
+  "raw": {
+   "L": 138.0,
+   "a_star": 3.0,
+   "b_star": -6.0,
+   "sat": 19.0
+  }
+ },
+ {
+  "img": "polA-Specificity-paper",
+  "gt": "negative",
+  "wb": {
+   "L": 147.0,
+   "a_star": 2.0,
+   "b_star": -4.0,
+   "sat": 15.0
+  },
+  "raw": {
+   "L": 127.0,
+   "a_star": 2.0,
+   "b_star": -4.0,
+   "sat": 16.0
+  }
+ },
+ {
+  "img": "polA-Specificity-paper",
+  "gt": "negative",
+  "wb": {
+   "L": 156.0,
+   "a_star": 4.0,
+   "b_star": -6.0,
+   "sat": 19.0
+  },
+  "raw": {
+   "L": 135.0,
+   "a_star": 3.0,
+   "b_star": -6.0,
+   "sat": 20.0
+  }
+ },
+ {
+  "img": "polA-Specificity-paper",
+  "gt": "negative",
+  "wb": {
+   "L": 159.0,
+   "a_star": 2.0,
+   "b_star": -2.0,
+   "sat": 9.0
+  },
+  "raw": {
+   "L": 138.0,
+   "a_star": 2.0,
+   "b_star": -2.0,
+   "sat": 10.0
+  }
+ },
+ {
+  "img": "polA-Specificity-paper",
+  "gt": "negative",
+  "wb": {
+   "L": 167.0,
+   "a_star": 5.0,
+   "b_star": -3.0,
+   "sat": 14.0
+  },
+  "raw": {
+   "L": 144.0,
+   "a_star": 4.0,
+   "b_star": -3.0,
+   "sat": 15.0
+  }
+ },
+ {
+  "img": "polA-Specificity-paper",
+  "gt": "negative",
+  "wb": {
+   "L": 171.0,
+   "a_star": 8.0,
+   "b_star": -6.0,
+   "sat": 23.0
+  },
+  "raw": {
+   "L": 148.0,
+   "a_star": 7.0,
+   "b_star": -6.0,
+   "sat": 23.0
+  }
+ },
+ {
+  "img": "polA-Specificity-paper",
+  "gt": "negative",
+  "wb": {
+   "L": 155.0,
+   "a_star": 5.0,
+   "b_star": -3.0,
+   "sat": 14.0
+  },
+  "raw": {
+   "L": 133.0,
+   "a_star": 4.0,
+   "b_star": -3.0,
+   "sat": 14.0
+  }
+ },
+ {
+  "img": "polA-Specificity-paper",
+  "gt": "negative",
+  "wb": {
+   "L": 155.0,
+   "a_star": 6.0,
+   "b_star": -6.0,
+   "sat": 22.0
+  },
+  "raw": {
+   "L": 133.0,
+   "a_star": 5.0,
+   "b_star": -6.0,
+   "sat": 23.0
+  }
+ },
+ {
+  "img": "polA-Specificity-paper",
+  "gt": "positive",
+  "wb": {
+   "L": 146.0,
+   "a_star": -5.0,
+   "b_star": -10.0,
+   "sat": 61.0
+  },
+  "raw": {
+   "L": 126.0,
+   "a_star": -5.0,
+   "b_star": -9.0,
+   "sat": 63.0
+  }
+ },
+ {
+  "img": "porA-sensitivity-paper",
+  "gt": "positive",
+  "wb": {
+   "L": 156.0,
+   "a_star": -8.0,
+   "b_star": -12.0,
+   "sat": 73.0
+  },
+  "raw": {
+   "L": 134.0,
+   "a_star": -5.0,
+   "b_star": -14.0,
+   "sat": 82.0
+  }
+ },
+ {
+  "img": "porA-sensitivity-paper",
+  "gt": "positive",
+  "wb": {
+   "L": 162.0,
+   "a_star": -6.0,
+   "b_star": -7.0,
+   "sat": 49.0
+  },
+  "raw": {
+   "L": 139.0,
+   "a_star": -3.0,
+   "b_star": -11.0,
+   "sat": 59.0
+  }
+ },
+ {
+  "img": "porA-sensitivity-paper",
+  "gt": "positive",
+  "wb": {
+   "L": 153.0,
+   "a_star": -4.0,
+   "b_star": -7.0,
+   "sat": 42.0
+  },
+  "raw": {
+   "L": 131.0,
+   "a_star": -1.0,
+   "b_star": -10.0,
+   "sat": 53.0
+  }
+ },
+ {
+  "img": "porA-sensitivity-paper",
+  "gt": "positive",
+  "wb": {
+   "L": 141.0,
+   "a_star": -4.0,
+   "b_star": -5.0,
+   "sat": 38.0
+  },
+  "raw": {
+   "L": 121.0,
+   "a_star": -2.0,
+   "b_star": -8.0,
+   "sat": 49.0
+  }
+ },
+ {
+  "img": "porA-sensitivity-paper",
+  "gt": "positive",
+  "wb": {
+   "L": 152.0,
+   "a_star": -1.0,
+   "b_star": -12.0,
+   "sat": 52.0
+  },
+  "raw": {
+   "L": 131.0,
+   "a_star": 1.0,
+   "b_star": -15.0,
+   "sat": 62.0
+  }
+ },
+ {
+  "img": "porA-sensitivity-paper",
+  "gt": "negative",
+  "wb": {
+   "L": 133.0,
+   "a_star": 7.0,
+   "b_star": -11.0,
+   "sat": 40.0
+  },
+  "raw": {
+   "L": 114.0,
+   "a_star": 8.0,
+   "b_star": -14.0,
+   "sat": 52.0
+  }
+ },
+ {
+  "img": "porA-sensitivity-paper",
+  "gt": "negative",
+  "wb": {
+   "L": 142.0,
+   "a_star": 7.0,
+   "b_star": -14.0,
+   "sat": 44.0
+  },
+  "raw": {
+   "L": 122.0,
+   "a_star": 8.0,
+   "b_star": -16.0,
+   "sat": 56.0
+  }
+ },
+ {
+  "img": "porA-sensitivity-paper",
+  "gt": "negative",
+  "wb": {
+   "L": 134.0,
+   "a_star": 2.0,
+   "b_star": -8.0,
+   "sat": 34.0
+  },
+  "raw": {
+   "L": 114.0,
+   "a_star": 3.0,
+   "b_star": -11.0,
+   "sat": 45.0
+  }
+ },
+ {
+  "img": "porA-specificity-1-_jp",
+  "gt": "positive",
+  "wb": {
+   "L": 160.0,
+   "a_star": -4.0,
+   "b_star": -6.0,
+   "sat": 39.0
+  },
+  "raw": {
+   "L": 141.0,
+   "a_star": -3.0,
+   "b_star": -6.0,
+   "sat": 43.0
+  }
+ },
+ {
+  "img": "porA-specificity-1-_jp",
+  "gt": "negative",
+  "wb": {
+   "L": 151.0,
+   "a_star": 5.0,
+   "b_star": -14.0,
+   "sat": 43.0
+  },
+  "raw": {
+   "L": 133.0,
+   "a_star": 5.0,
+   "b_star": -14.0,
+   "sat": 46.0
+  }
+ },
+ {
+  "img": "porA-specificity-1-_jp",
+  "gt": "negative",
+  "wb": {
+   "L": 145.0,
+   "a_star": 5.0,
+   "b_star": -11.0,
+   "sat": 34.0
+  },
+  "raw": {
+   "L": 127.0,
+   "a_star": 4.0,
+   "b_star": -11.0,
+   "sat": 37.0
+  }
+ },
+ {
+  "img": "porA-specificity-1-_jp",
+  "gt": "negative",
+  "wb": {
+   "L": 132.0,
+   "a_star": 4.0,
+   "b_star": -10.0,
+   "sat": 35.0
+  },
+  "raw": {
+   "L": 116.0,
+   "a_star": 4.0,
+   "b_star": -10.0,
+   "sat": 39.0
+  }
+ },
+ {
+  "img": "porA-specificity-1-_jp",
+  "gt": "negative",
+  "wb": {
+   "L": 147.0,
+   "a_star": 6.0,
+   "b_star": -16.0,
+   "sat": 49.0
+  },
+  "raw": {
+   "L": 129.0,
+   "a_star": 5.0,
+   "b_star": -15.0,
+   "sat": 52.0
+  }
+ },
+ {
+  "img": "porA-specificity-1-_jp",
+  "gt": "negative",
+  "wb": {
+   "L": 130.0,
+   "a_star": 4.0,
+   "b_star": -12.0,
+   "sat": 44.0
+  },
+  "raw": {
+   "L": 114.0,
+   "a_star": 4.0,
+   "b_star": -12.0,
+   "sat": 48.0
+  }
+ },
+ {
+  "img": "porA-specificity-1-_jp",
+  "gt": "negative",
+  "wb": {
+   "L": 144.0,
+   "a_star": 7.0,
+   "b_star": -13.0,
+   "sat": 41.0
+  },
+  "raw": {
+   "L": 127.0,
+   "a_star": 6.0,
+   "b_star": -12.0,
+   "sat": 43.0
+  }
+ },
+ {
+  "img": "porA-specificity-1-_jp",
+  "gt": "negative",
+  "wb": {
+   "L": 138.0,
+   "a_star": 3.0,
+   "b_star": -10.0,
+   "sat": 35.0
+  },
+  "raw": {
+   "L": 121.0,
+   "a_star": 3.0,
+   "b_star": -10.0,
+   "sat": 39.0
+  }
+ },
+ {
+  "img": "Copy-of-Positive-Negat",
+  "gt": "positive",
+  "wb": {
+   "L": 137.0,
+   "a_star": -5.0,
+   "b_star": -5.0,
+   "sat": 45.0
+  },
+  "raw": {
+   "L": 117.0,
+   "a_star": -5.0,
+   "b_star": -5.0,
+   "sat": 47.0
+  }
+ },
+ {
+  "img": "Copy-of-Positive-Negat",
+  "gt": "positive",
+  "wb": {
+   "L": 145.0,
+   "a_star": -4.0,
+   "b_star": -10.0,
+   "sat": 59.0
+  },
+  "raw": {
+   "L": 125.0,
+   "a_star": -4.0,
+   "b_star": -9.0,
+   "sat": 61.0
+  }
+ },
+ {
+  "img": "Copy-of-Positive-Negat",
+  "gt": "negative",
+  "wb": {
+   "L": 144.0,
+   "a_star": 4.0,
+   "b_star": -3.0,
+   "sat": 15.0
+  },
+  "raw": {
+   "L": 124.0,
+   "a_star": 3.0,
+   "b_star": -3.0,
+   "sat": 15.0
+  }
+ },
+ {
+  "img": "Copy-of-Positive-Negat",
+  "gt": "negative",
+  "wb": {
+   "L": 162.0,
+   "a_star": 9.0,
+   "b_star": -7.0,
+   "sat": 27.0
+  },
+  "raw": {
+   "L": 139.0,
+   "a_star": 8.0,
+   "b_star": -6.0,
+   "sat": 27.0
+  }
+ },
+ {
+  "img": "ompA-Specificity-Paper",
+  "gt": "positive",
+  "wb": {
+   "L": 160.0,
+   "a_star": -6.0,
+   "b_star": -7.0,
+   "sat": 51.0
+  },
+  "raw": {
+   "L": 140.0,
+   "a_star": -5.0,
+   "b_star": -8.0,
+   "sat": 57.0
+  }
+ },
+ {
+  "img": "ompA-Specificity-Paper",
+  "gt": "negative",
+  "wb": {
+   "L": 147.0,
+   "a_star": 5.0,
+   "b_star": -8.0,
+   "sat": 29.0
+  },
+  "raw": {
+   "L": 129.0,
+   "a_star": 5.0,
+   "b_star": -9.0,
+   "sat": 32.0
+  }
+ },
+ {
+  "img": "ompA-Specificity-Paper",
+  "gt": "negative",
+  "wb": {
+   "L": 144.0,
+   "a_star": 6.0,
+   "b_star": -12.0,
+   "sat": 39.0
+  },
+  "raw": {
+   "L": 126.0,
+   "a_star": 6.0,
+   "b_star": -12.0,
+   "sat": 43.0
+  }
+ },
+ {
+  "img": "ompA-Specificity-Paper",
+  "gt": "negative",
+  "wb": {
+   "L": 151.0,
+   "a_star": 5.0,
+   "b_star": -9.0,
+   "sat": 29.0
+  },
+  "raw": {
+   "L": 132.0,
+   "a_star": 4.0,
+   "b_star": -10.0,
+   "sat": 33.0
+  }
+ },
+ {
+  "img": "ompA-Specificity-Paper",
+  "gt": "negative",
+  "wb": {
+   "L": 163.0,
+   "a_star": 5.0,
+   "b_star": -7.0,
+   "sat": 23.0
+  },
+  "raw": {
+   "L": 143.0,
+   "a_star": 5.0,
+   "b_star": -8.0,
+   "sat": 26.0
+  }
+ },
+ {
+  "img": "ompA-Specificity-Paper",
+  "gt": "negative",
+  "wb": {
+   "L": 172.0,
+   "a_star": 5.0,
+   "b_star": -6.0,
+   "sat": 20.0
+  },
+  "raw": {
+   "L": 151.0,
+   "a_star": 4.0,
+   "b_star": -7.0,
+   "sat": 24.0
+  }
+ },
+ {
+  "img": "ompA-Specificity-Paper",
+  "gt": "negative",
+  "wb": {
+   "L": 153.0,
+   "a_star": 6.0,
+   "b_star": -8.0,
+   "sat": 27.0
+  },
+  "raw": {
+   "L": 134.0,
+   "a_star": 5.0,
+   "b_star": -9.0,
+   "sat": 31.0
+  }
+ },
+ {
+  "img": "ompA-Specificity-Paper",
+  "gt": "negative",
+  "wb": {
+   "L": 152.0,
+   "a_star": 4.0,
+   "b_star": -8.0,
+   "sat": 26.0
+  },
+  "raw": {
+   "L": 132.0,
+   "a_star": 4.0,
+   "b_star": -9.0,
+   "sat": 30.0
+  }
+ }
+]

@@ -1,0 +1,1208 @@
+[
+ {
+  "file": "calcein_rack_00.jpg",
+  "dye": "calcein",
+  "tubes": [
+   {
+    "box": [
+     -16,
+     123,
+     279,
+     627
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     232,
+     151,
+     494,
+     652
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     446,
+     176,
+     773,
+     684
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     725,
+     208,
+     1019,
+     712
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     971,
+     236,
+     1298,
+     744
+    ],
+    "label": "calcein_positive"
+   }
+  ]
+ },
+ {
+  "file": "xylenol_rack_01.jpg",
+  "dye": "xylenol",
+  "tubes": [
+   {
+    "box": [
+     -15,
+     399,
+     269,
+     901
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     228,
+     424,
+     501,
+     924
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     460,
+     447,
+     760,
+     950
+    ],
+    "label": "xylenol_positive"
+   }
+  ]
+ },
+ {
+  "file": "calcein_rack_02.jpg",
+  "dye": "calcein",
+  "tubes": [
+   {
+    "box": [
+     13,
+     330,
+     248,
+     820
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     246,
+     343,
+     547,
+     837
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     545,
+     359,
+     907,
+     857
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     905,
+     379,
+     1206,
+     874
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     1204,
+     396,
+     1504,
+     891
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     1502,
+     413,
+     1769,
+     906
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     1767,
+     428,
+     2125,
+     925
+    ],
+    "label": "calcein_positive"
+   }
+  ]
+ },
+ {
+  "file": "xylenol_rack_03.jpg",
+  "dye": "xylenol",
+  "tubes": [
+   {
+    "box": [
+     -1,
+     184,
+     293,
+     675
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     281,
+     196,
+     543,
+     686
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     531,
+     207,
+     840,
+     699
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     828,
+     220,
+     1205,
+     715
+    ],
+    "label": "xylenol_negative"
+   }
+  ]
+ },
+ {
+  "file": "calcein_rack_04.jpg",
+  "dye": "calcein",
+  "tubes": [
+   {
+    "box": [
+     25,
+     204,
+     381,
+     698
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     396,
+     192,
+     690,
+     682
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     705,
+     180,
+     960,
+     670
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     976,
+     170,
+     1207,
+     659
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     1222,
+     159,
+     1478,
+     648
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     1493,
+     147,
+     1768,
+     637
+    ],
+    "label": "calcein_negative"
+   }
+  ]
+ },
+ {
+  "file": "xylenol_rack_05.jpg",
+  "dye": "xylenol",
+  "tubes": [
+   {
+    "box": [
+     1,
+     292,
+     341,
+     802
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     308,
+     248,
+     717,
+     766
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     684,
+     212,
+     1026,
+     722
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     993,
+     181,
+     1288,
+     686
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     1255,
+     145,
+     1597,
+     655
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     1564,
+     109,
+     1904,
+     619
+    ],
+    "label": "xylenol_negative"
+   }
+  ]
+ },
+ {
+  "file": "calcein_rack_06.jpg",
+  "dye": "calcein",
+  "tubes": [
+   {
+    "box": [
+     22,
+     415,
+     281,
+     904
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     294,
+     426,
+     568,
+     915
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     581,
+     437,
+     840,
+     926
+    ],
+    "label": "calcein_negative"
+   }
+  ]
+ },
+ {
+  "file": "xylenol_rack_07.jpg",
+  "dye": "xylenol",
+  "tubes": [
+   {
+    "box": [
+     13,
+     286,
+     271,
+     769
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     282,
+     284,
+     540,
+     766
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     551,
+     281,
+     813,
+     763
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     824,
+     278,
+     1070,
+     761
+    ],
+    "label": "xylenol_positive"
+   }
+  ]
+ },
+ {
+  "file": "calcein_rack_08.jpg",
+  "dye": "calcein",
+  "tubes": [
+   {
+    "box": [
+     2,
+     274,
+     290,
+     762
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     285,
+     266,
+     572,
+     754
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     568,
+     258,
+     855,
+     746
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     851,
+     251,
+     1123,
+     738
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     1119,
+     243,
+     1406,
+     730
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     1402,
+     236,
+     1651,
+     723
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     1646,
+     229,
+     1900,
+     716
+    ],
+    "label": "calcein_negative"
+   }
+  ]
+ },
+ {
+  "file": "xylenol_rack_09.jpg",
+  "dye": "xylenol",
+  "tubes": [
+   {
+    "box": [
+     22,
+     230,
+     292,
+     717
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     308,
+     223,
+     547,
+     709
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     563,
+     214,
+     862,
+     702
+    ],
+    "label": "xylenol_negative"
+   }
+  ]
+ },
+ {
+  "file": "calcein_rack_10.jpg",
+  "dye": "calcein",
+  "tubes": [
+   {
+    "box": [
+     -4,
+     196,
+     300,
+     693
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     278,
+     215,
+     583,
+     712
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     561,
+     233,
+     847,
+     729
+    ],
+    "label": "calcein_negative"
+   }
+  ]
+ },
+ {
+  "file": "xylenol_rack_11.jpg",
+  "dye": "xylenol",
+  "tubes": [
+   {
+    "box": [
+     4,
+     438,
+     297,
+     936
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     281,
+     415,
+     591,
+     915
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     575,
+     392,
+     895,
+     892
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     879,
+     373,
+     1141,
+     869
+    ],
+    "label": "xylenol_positive"
+   }
+  ]
+ },
+ {
+  "file": "calcein_rack_12.jpg",
+  "dye": "calcein",
+  "tubes": [
+   {
+    "box": [
+     17,
+     234,
+     233,
+     717
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     247,
+     238,
+     528,
+     722
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     542,
+     242,
+     792,
+     726
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     806,
+     246,
+     1087,
+     730
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     1101,
+     250,
+     1344,
+     734
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     1358,
+     254,
+     1639,
+     738
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     1653,
+     259,
+     1934,
+     743
+    ],
+    "label": "calcein_positive"
+   }
+  ]
+ },
+ {
+  "file": "xylenol_rack_13.jpg",
+  "dye": "xylenol",
+  "tubes": [
+   {
+    "box": [
+     -4,
+     409,
+     369,
+     902
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     355,
+     398,
+     631,
+     888
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     617,
+     387,
+     910,
+     878
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     896,
+     376,
+     1172,
+     866
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     1158,
+     367,
+     1418,
+     856
+    ],
+    "label": "xylenol_positive"
+   }
+  ]
+ },
+ {
+  "file": "calcein_rack_14.jpg",
+  "dye": "calcein",
+  "tubes": [
+   {
+    "box": [
+     19,
+     181,
+     273,
+     668
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     285,
+     189,
+     630,
+     679
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     642,
+     200,
+     868,
+     686
+    ],
+    "label": "calcein_negative"
+   }
+  ]
+ },
+ {
+  "file": "xylenol_rack_15.jpg",
+  "dye": "xylenol",
+  "tubes": [
+   {
+    "box": [
+     21,
+     308,
+     304,
+     808
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     298,
+     281,
+     594,
+     782
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     588,
+     255,
+     884,
+     756
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     878,
+     228,
+     1174,
+     729
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     1168,
+     201,
+     1467,
+     703
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     1462,
+     175,
+     1761,
+     676
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     1755,
+     145,
+     2082,
+     649
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     2076,
+     113,
+     2430,
+     620
+    ],
+    "label": "xylenol_positive"
+   }
+  ]
+ },
+ {
+  "file": "calcein_rack_16.jpg",
+  "dye": "calcein",
+  "tubes": [
+   {
+    "box": [
+     -1,
+     238,
+     264,
+     740
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     230,
+     266,
+     561,
+     776
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     527,
+     303,
+     796,
+     805
+    ],
+    "label": "calcein_negative"
+   }
+  ]
+ },
+ {
+  "file": "xylenol_rack_17.jpg",
+  "dye": "xylenol",
+  "tubes": [
+   {
+    "box": [
+     -9,
+     306,
+     401,
+     825
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     356,
+     351,
+     698,
+     862
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     654,
+     387,
+     967,
+     895
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     923,
+     420,
+     1232,
+     928
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     1188,
+     453,
+     1474,
+     957
+    ],
+    "label": "xylenol_positive"
+   }
+  ]
+ },
+ {
+  "file": "calcein_rack_18.jpg",
+  "dye": "calcein",
+  "tubes": [
+   {
+    "box": [
+     32,
+     318,
+     245,
+     799
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     277,
+     317,
+     552,
+     798
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     584,
+     316,
+     825,
+     797
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     857,
+     315,
+     1132,
+     796
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     1164,
+     314,
+     1405,
+     795
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     1437,
+     313,
+     1674,
+     794
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     1706,
+     312,
+     1981,
+     793
+    ],
+    "label": "calcein_positive"
+   }
+  ]
+ },
+ {
+  "file": "xylenol_rack_19.jpg",
+  "dye": "xylenol",
+  "tubes": [
+   {
+    "box": [
+     10,
+     217,
+     419,
+     736
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     395,
+     263,
+     736,
+     774
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     712,
+     301,
+     1068,
+     814
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     1043,
+     341,
+     1386,
+     852
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     1362,
+     379,
+     1655,
+     884
+    ],
+    "label": "xylenol_positive"
+   }
+  ]
+ },
+ {
+  "file": "calcein_rack_20.jpg",
+  "dye": "calcein",
+  "tubes": [
+   {
+    "box": [
+     16,
+     164,
+     334,
+     667
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     325,
+     193,
+     643,
+     697
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     633,
+     222,
+     918,
+     723
+    ],
+    "label": "calcein_negative"
+   },
+   {
+    "box": [
+     908,
+     248,
+     1226,
+     752
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     1217,
+     278,
+     1535,
+     781
+    ],
+    "label": "calcein_negative"
+   }
+  ]
+ },
+ {
+  "file": "xylenol_rack_21.jpg",
+  "dye": "xylenol",
+  "tubes": [
+   {
+    "box": [
+     5,
+     348,
+     290,
+     829
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     295,
+     347,
+     584,
+     828
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     589,
+     346,
+     878,
+     827
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     883,
+     345,
+     1158,
+     826
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     1163,
+     344,
+     1520,
+     825
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     1525,
+     343,
+     1881,
+     824
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     1886,
+     342,
+     2128,
+     823
+    ],
+    "label": "xylenol_positive"
+   }
+  ]
+ },
+ {
+  "file": "calcein_rack_22.jpg",
+  "dye": "calcein",
+  "tubes": [
+   {
+    "box": [
+     -5,
+     304,
+     314,
+     808
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     283,
+     275,
+     602,
+     780
+    ],
+    "label": "calcein_positive"
+   },
+   {
+    "box": [
+     571,
+     247,
+     891,
+     751
+    ],
+    "label": "calcein_positive"
+   }
+  ]
+ },
+ {
+  "file": "xylenol_rack_23.jpg",
+  "dye": "xylenol",
+  "tubes": [
+   {
+    "box": [
+     -8,
+     323,
+     318,
+     825
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     287,
+     303,
+     552,
+     800
+    ],
+    "label": "xylenol_positive"
+   },
+   {
+    "box": [
+     521,
+     278,
+     844,
+     781
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     813,
+     254,
+     1138,
+     756
+    ],
+    "label": "xylenol_negative"
+   },
+   {
+    "box": [
+     1107,
+     228,
+     1447,
+     731
+    ],
+    "label": "xylenol_positive"
+   }
+  ]
+ }
+]

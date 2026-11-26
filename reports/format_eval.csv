@@ -1,0 +1,640 @@
+set,file,variant,truth,pred,score,cool_frac,dish,warm_peak
+paper (real),Copy-of-Positive-Negative-Paper_jpg.rf.c3c91567e313f0e43c430aa83e1e698a.jpg,original,paper,paper,0.431,0.679,0.23,30.9
+paper (real),Copy-of-Positive-Negative-Paper_jpg.rf.c3c91567e313f0e43c430aa83e1e698a.jpg,rot90,paper,paper,0.434,0.684,0.14,30.9
+paper (real),Copy-of-Positive-Negative-Paper_jpg.rf.c3c91567e313f0e43c430aa83e1e698a.jpg,small_30pct,paper,paper,0.506,0.715,0.14,29.8
+paper (real),Copy-of-Positive-Negative-Paper_jpg.rf.c3c91567e313f0e43c430aa83e1e698a.jpg,dark,paper,paper,0.257,0.605,0.25,33.8
+paper (real),Copy-of-Positive-Negative-Paper_jpg.rf.c3c91567e313f0e43c430aa83e1e698a.jpg,bright,paper,paper,0.616,0.76,0.07,28.0
+paper (real),Copy-of-Positive-Negative-Paper_jpg.rf.c3c91567e313f0e43c430aa83e1e698a.jpg,jpeg_q40,paper,paper,0.478,0.661,0.2,29.7
+paper (real),Copy-of-Positive-Negative-Paper_jpg.rf.c3c91567e313f0e43c430aa83e1e698a.jpg,warm_light,paper,paper,0.424,0.689,0.2,31.2
+paper (real),Copy-of-Positive-Negative-Paper_jpg.rf.c3c91567e313f0e43c430aa83e1e698a.jpg,cool_light,paper,paper,0.39,0.685,0.19,31.9
+paper (real),Copy-of-Positive-Negative-Paper_jpg.rf.c3c91567e313f0e43c430aa83e1e698a.jpg,tight_crop,paper,paper,0.63,0.853,0.21,28.9
+paper (real),ompA-Sensitivity-paper_jpg.rf.5846092551464b2221aa12e6b3de05ea.jpg,original,paper,paper,0.833,0.976,0.31,26.0
+paper (real),ompA-Sensitivity-paper_jpg.rf.5846092551464b2221aa12e6b3de05ea.jpg,rot90,paper,paper,0.833,0.976,0.33,26.0
+paper (real),ompA-Sensitivity-paper_jpg.rf.5846092551464b2221aa12e6b3de05ea.jpg,small_30pct,paper,paper,0.842,0.987,0.3,25.0
+paper (real),ompA-Sensitivity-paper_jpg.rf.5846092551464b2221aa12e6b3de05ea.jpg,dark,paper,paper,0.746,0.978,0.32,28.0
+paper (real),ompA-Sensitivity-paper_jpg.rf.5846092551464b2221aa12e6b3de05ea.jpg,bright,paper,paper,0.848,0.997,0.36,22.9
+paper (real),ompA-Sensitivity-paper_jpg.rf.5846092551464b2221aa12e6b3de05ea.jpg,jpeg_q40,paper,paper,0.69,0.945,0.27,28.8
+paper (real),ompA-Sensitivity-paper_jpg.rf.5846092551464b2221aa12e6b3de05ea.jpg,warm_light,paper,paper,0.834,0.976,0.34,26.0
+paper (real),ompA-Sensitivity-paper_jpg.rf.5846092551464b2221aa12e6b3de05ea.jpg,cool_light,paper,paper,0.824,0.974,0.32,26.2
+paper (real),ompA-Sensitivity-paper_jpg.rf.5846092551464b2221aa12e6b3de05ea.jpg,tight_crop,paper,paper,0.768,1.0,0.33,27.8
+paper (real),ompA-Specificity-Paper_jpg.rf.2966c14adb189bd84fefb8ae9923b502.jpg,original,paper,paper,0.557,0.683,0.36,28.2
+paper (real),ompA-Specificity-Paper_jpg.rf.2966c14adb189bd84fefb8ae9923b502.jpg,rot90,paper,paper,0.557,0.683,0.38,28.2
+paper (real),ompA-Specificity-Paper_jpg.rf.2966c14adb189bd84fefb8ae9923b502.jpg,small_30pct,paper,paper,0.594,0.727,0.33,28.0
+paper (real),ompA-Specificity-Paper_jpg.rf.2966c14adb189bd84fefb8ae9923b502.jpg,dark,paper,paper,0.455,0.661,0.35,30.2
+paper (real),ompA-Specificity-Paper_jpg.rf.2966c14adb189bd84fefb8ae9923b502.jpg,bright,paper,paper,0.792,0.903,0.28,25.7
+paper (real),ompA-Specificity-Paper_jpg.rf.2966c14adb189bd84fefb8ae9923b502.jpg,jpeg_q40,paper,paper,0.409,0.627,0.29,30.7
+paper (real),ompA-Specificity-Paper_jpg.rf.2966c14adb189bd84fefb8ae9923b502.jpg,warm_light,paper,paper,0.525,0.672,0.4,28.8
+paper (real),ompA-Specificity-Paper_jpg.rf.2966c14adb189bd84fefb8ae9923b502.jpg,cool_light,paper,paper,0.504,0.648,0.35,28.9
+paper (real),ompA-Specificity-Paper_jpg.rf.2966c14adb189bd84fefb8ae9923b502.jpg,tight_crop,paper,paper,0.718,0.866,0.4,27.1
+paper (real),polA Sensitivity paper.jpg,original,paper,paper,0.492,0.572,0.85,31.0
+paper (real),polA Sensitivity paper.jpg,rot90,paper,paper,0.511,0.572,0.89,31.0
+paper (real),polA Sensitivity paper.jpg,small_30pct,paper,paper,0.51,0.586,0.77,29.9
+paper (real),polA Sensitivity paper.jpg,dark,paper,paper,0.405,0.544,0.95,33.0
+paper (real),polA Sensitivity paper.jpg,bright,paper,paper,0.68,0.748,0.9,29.7
+paper (real),polA Sensitivity paper.jpg,jpeg_q40,paper,paper,0.76,0.675,0.91,27.0
+paper (real),polA Sensitivity paper.jpg,warm_light,paper,paper,0.523,0.577,0.91,30.9
+paper (real),polA Sensitivity paper.jpg,cool_light,paper,paper,0.511,0.566,0.93,31.0
+paper (real),polA Sensitivity paper.jpg,tight_crop,paper,paper,0.592,0.81,0.62,29.3
+paper (real),polA-Sensitivity-paper_jpg.rf.65092e56c9a3684a5f5287a339119d98.jpg,original,paper,paper,0.453,0.653,0.36,30.1
+paper (real),polA-Sensitivity-paper_jpg.rf.65092e56c9a3684a5f5287a339119d98.jpg,rot90,paper,paper,0.453,0.654,0.39,30.1
+paper (real),polA-Sensitivity-paper_jpg.rf.65092e56c9a3684a5f5287a339119d98.jpg,small_30pct,paper,paper,0.48,0.692,0.29,30.0
+paper (real),polA-Sensitivity-paper_jpg.rf.65092e56c9a3684a5f5287a339119d98.jpg,dark,paper,paper,0.3,0.604,0.36,32.8
+paper (real),polA-Sensitivity-paper_jpg.rf.65092e56c9a3684a5f5287a339119d98.jpg,bright,paper,paper,0.632,0.8,0.25,28.1
+paper (real),polA-Sensitivity-paper_jpg.rf.65092e56c9a3684a5f5287a339119d98.jpg,jpeg_q40,paper,paper,0.434,0.639,0.33,30.4
+paper (real),polA-Sensitivity-paper_jpg.rf.65092e56c9a3684a5f5287a339119d98.jpg,warm_light,paper,paper,0.456,0.663,0.35,30.2
+paper (real),polA-Sensitivity-paper_jpg.rf.65092e56c9a3684a5f5287a339119d98.jpg,cool_light,paper,paper,0.447,0.649,0.35,30.2
+paper (real),polA-Sensitivity-paper_jpg.rf.65092e56c9a3684a5f5287a339119d98.jpg,tight_crop,paper,paper,0.647,0.875,0.44,28.8
+paper (real),polA-Specificity-paper_jpg.rf.53af524d91925f53145f2942ee701ab3.jpg,original,paper,paper,0.825,0.959,0.3,23.2
+paper (real),polA-Specificity-paper_jpg.rf.53af524d91925f53145f2942ee701ab3.jpg,rot90,paper,paper,0.826,0.961,0.29,23.2
+paper (real),polA-Specificity-paper_jpg.rf.53af524d91925f53145f2942ee701ab3.jpg,small_30pct,paper,paper,0.836,0.977,0.27,21.0
+paper (real),polA-Specificity-paper_jpg.rf.53af524d91925f53145f2942ee701ab3.jpg,dark,paper,paper,0.795,0.909,0.31,25.7
+paper (real),polA-Specificity-paper_jpg.rf.53af524d91925f53145f2942ee701ab3.jpg,bright,paper,paper,0.837,0.979,0.35,20.2
+paper (real),polA-Specificity-paper_jpg.rf.53af524d91925f53145f2942ee701ab3.jpg,jpeg_q40,paper,paper,0.82,0.95,0.3,22.2
+paper (real),polA-Specificity-paper_jpg.rf.53af524d91925f53145f2942ee701ab3.jpg,warm_light,paper,paper,0.822,0.954,0.32,24.0
+paper (real),polA-Specificity-paper_jpg.rf.53af524d91925f53145f2942ee701ab3.jpg,cool_light,paper,paper,0.824,0.957,0.34,23.4
+paper (real),polA-Specificity-paper_jpg.rf.53af524d91925f53145f2942ee701ab3.jpg,tight_crop,paper,paper,0.84,0.984,0.4,22.1
+paper (real),porA-sensitivity-paper_jpg.rf.371f464c1f0667f55271dfceeee7af80.jpg,original,paper,paper,0.748,0.929,0.29,27.3
+paper (real),porA-sensitivity-paper_jpg.rf.371f464c1f0667f55271dfceeee7af80.jpg,rot90,paper,paper,0.748,0.929,0.3,27.3
+paper (real),porA-sensitivity-paper_jpg.rf.371f464c1f0667f55271dfceeee7af80.jpg,small_30pct,paper,paper,0.811,0.952,0.28,26.2
+paper (real),porA-sensitivity-paper_jpg.rf.371f464c1f0667f55271dfceeee7af80.jpg,dark,paper,paper,0.668,0.921,0.29,28.9
+paper (real),porA-sensitivity-paper_jpg.rf.371f464c1f0667f55271dfceeee7af80.jpg,bright,paper,paper,0.84,0.984,0.27,23.2
+paper (real),porA-sensitivity-paper_jpg.rf.371f464c1f0667f55271dfceeee7af80.jpg,jpeg_q40,paper,paper,0.819,0.949,0.29,23.9
+paper (real),porA-sensitivity-paper_jpg.rf.371f464c1f0667f55271dfceeee7af80.jpg,warm_light,paper,paper,0.724,0.926,0.29,27.8
+paper (real),porA-sensitivity-paper_jpg.rf.371f464c1f0667f55271dfceeee7af80.jpg,cool_light,paper,paper,0.768,0.94,0.28,27.0
+paper (real),porA-sensitivity-paper_jpg.rf.371f464c1f0667f55271dfceeee7af80.jpg,tight_crop,paper,paper,0.687,0.982,0.41,29.3
+paper (real),porA-specificity-1-_jpg.rf.bc43d1861a7a4adb7ff332942da1eed7.jpg,original,paper,paper,0.742,0.871,0.3,26.7
+paper (real),porA-specificity-1-_jpg.rf.bc43d1861a7a4adb7ff332942da1eed7.jpg,rot90,paper,paper,0.742,0.871,0.28,26.7
+paper (real),porA-specificity-1-_jpg.rf.bc43d1861a7a4adb7ff332942da1eed7.jpg,small_30pct,paper,paper,0.793,0.905,0.28,25.7
+paper (real),porA-specificity-1-_jpg.rf.bc43d1861a7a4adb7ff332942da1eed7.jpg,dark,paper,paper,0.587,0.866,0.27,30.0
+paper (real),porA-specificity-1-_jpg.rf.bc43d1861a7a4adb7ff332942da1eed7.jpg,bright,paper,paper,0.808,0.93,0.28,24.7
+paper (real),porA-specificity-1-_jpg.rf.bc43d1861a7a4adb7ff332942da1eed7.jpg,jpeg_q40,paper,paper,0.763,0.918,0.28,26.8
+paper (real),porA-specificity-1-_jpg.rf.bc43d1861a7a4adb7ff332942da1eed7.jpg,warm_light,paper,paper,0.733,0.867,0.29,26.8
+paper (real),porA-specificity-1-_jpg.rf.bc43d1861a7a4adb7ff332942da1eed7.jpg,cool_light,paper,paper,0.727,0.86,0.29,26.9
+paper (real),porA-specificity-1-_jpg.rf.bc43d1861a7a4adb7ff332942da1eed7.jpg,tight_crop,paper,paper,0.629,0.951,0.41,30.2
+tube crop (real),calcein_negative_01.jpg,original,tube,tube,-0.85,0.0,0.34,66.3
+tube crop (real),calcein_negative_01.jpg,rot90,tube,tube,-0.85,0.0,0.21,66.3
+tube crop (real),calcein_negative_01.jpg,small_30pct,tube,tube,-0.85,0.0,0.23,67.0
+tube crop (real),calcein_negative_01.jpg,dark,tube,tube,-0.85,0.0,0.33,74.0
+tube crop (real),calcein_negative_01.jpg,bright,tube,tube,-0.85,0.0,0.42,81.9
+tube crop (real),calcein_negative_01.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.23,62.1
+tube crop (real),calcein_negative_01.jpg,warm_light,tube,tube,-0.85,0.0,0.25,67.8
+tube crop (real),calcein_negative_01.jpg,cool_light,tube,tube,-0.85,0.0,0.35,68.8
+tube crop (real),calcein_negative_01.jpg,tight_crop,tube,tube,-0.85,0.0,0.27,74.0
+tube crop (real),calcein_negative_02.jpg,original,tube,tube,-0.85,0.0,0.28,68.8
+tube crop (real),calcein_negative_02.jpg,rot90,tube,tube,-0.85,0.0,0.22,68.8
+tube crop (real),calcein_negative_02.jpg,small_30pct,tube,tube,-0.85,0.0,0.23,68.1
+tube crop (real),calcein_negative_02.jpg,dark,tube,tube,-0.85,0.0,0.25,75.9
+tube crop (real),calcein_negative_02.jpg,bright,tube,tube,-0.85,0.0,0.34,85.1
+tube crop (real),calcein_negative_02.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.29,60.8
+tube crop (real),calcein_negative_02.jpg,warm_light,tube,tube,-0.85,0.0,0.22,70.0
+tube crop (real),calcein_negative_02.jpg,cool_light,tube,tube,-0.85,0.0,0.25,71.1
+tube crop (real),calcein_negative_02.jpg,tight_crop,tube,tube,-0.85,0.0,0.45,76.7
+tube crop (real),calcein_negative_03.jpg,original,tube,tube,-0.85,0.0,0.28,80.0
+tube crop (real),calcein_negative_03.jpg,rot90,tube,tube,-0.85,0.0,0.18,80.0
+tube crop (real),calcein_negative_03.jpg,small_30pct,tube,tube,-0.85,0.0,0.19,78.8
+tube crop (real),calcein_negative_03.jpg,dark,tube,tube,-0.85,0.0,0.33,85.2
+tube crop (real),calcein_negative_03.jpg,bright,tube,tube,-0.85,0.0,0.53,95.3
+tube crop (real),calcein_negative_03.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.23,70.1
+tube crop (real),calcein_negative_03.jpg,warm_light,tube,tube,-0.85,0.0,0.3,82.1
+tube crop (real),calcein_negative_03.jpg,cool_light,tube,tube,-0.85,0.0,0.29,81.8
+tube crop (real),calcein_negative_03.jpg,tight_crop,tube,tube,-0.85,0.0,0.24,88.0
+tube crop (real),calcein_negative_04.jpg,original,tube,tube,-0.85,0.0,0.18,84.0
+tube crop (real),calcein_negative_04.jpg,rot90,tube,tube,-0.85,0.0,0.19,84.7
+tube crop (real),calcein_negative_04.jpg,small_30pct,tube,tube,-0.85,0.0,0.22,81.2
+tube crop (real),calcein_negative_04.jpg,dark,tube,tube,-0.85,0.0,0.23,89.3
+tube crop (real),calcein_negative_04.jpg,bright,tube,tube,-0.85,0.0,0.25,102.3
+tube crop (real),calcein_negative_04.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.31,80.3
+tube crop (real),calcein_negative_04.jpg,warm_light,tube,tube,-0.85,0.0,0.19,85.8
+tube crop (real),calcein_negative_04.jpg,cool_light,tube,tube,-0.85,0.0,0.27,86.8
+tube crop (real),calcein_negative_04.jpg,tight_crop,tube,tube,-0.85,0.0,0.23,89.9
+tube crop (real),calcein_negative_05.jpg,original,tube,tube,-0.85,0.0,0.29,77.2
+tube crop (real),calcein_negative_05.jpg,rot90,tube,tube,-0.85,0.0,0.18,77.2
+tube crop (real),calcein_negative_05.jpg,small_30pct,tube,tube,-0.85,0.0,0.28,78.1
+tube crop (real),calcein_negative_05.jpg,dark,tube,tube,-0.85,0.0,0.0,87.0
+tube crop (real),calcein_negative_05.jpg,bright,tube,tube,-0.85,0.0,0.26,95.4
+tube crop (real),calcein_negative_05.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,72.8
+tube crop (real),calcein_negative_05.jpg,warm_light,tube,tube,-0.85,0.0,0.0,79.1
+tube crop (real),calcein_negative_05.jpg,cool_light,tube,tube,-0.85,0.0,0.19,79.9
+tube crop (real),calcein_negative_05.jpg,tight_crop,tube,tube,-0.85,0.0,0.28,86.3
+tube crop (real),calcein_negative_06.jpg,original,tube,tube,-0.85,0.0,0.25,82.1
+tube crop (real),calcein_negative_06.jpg,rot90,tube,tube,-0.85,0.0,0.2,82.3
+tube crop (real),calcein_negative_06.jpg,small_30pct,tube,tube,-0.85,0.0,0.27,83.1
+tube crop (real),calcein_negative_06.jpg,dark,tube,tube,-0.85,0.0,0.35,88.0
+tube crop (real),calcein_negative_06.jpg,bright,tube,tube,-0.85,0.0,0.29,98.8
+tube crop (real),calcein_negative_06.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.19,73.9
+tube crop (real),calcein_negative_06.jpg,warm_light,tube,tube,-0.85,0.0,0.21,84.7
+tube crop (real),calcein_negative_06.jpg,cool_light,tube,tube,-0.85,0.0,0.32,84.8
+tube crop (real),calcein_negative_06.jpg,tight_crop,tube,tube,-0.85,0.0,0.2,91.0
+tube crop (real),calcein_negative_07.jpg,original,tube,tube,-0.85,0.0,0.23,77.9
+tube crop (real),calcein_negative_07.jpg,rot90,tube,tube,-0.85,0.0,0.28,77.9
+tube crop (real),calcein_negative_07.jpg,small_30pct,tube,tube,-0.85,0.0,0.29,81.1
+tube crop (real),calcein_negative_07.jpg,dark,tube,tube,-0.85,0.0,0.3,87.0
+tube crop (real),calcein_negative_07.jpg,bright,tube,tube,-0.85,0.0,0.25,96.6
+tube crop (real),calcein_negative_07.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,68.3
+tube crop (real),calcein_negative_07.jpg,warm_light,tube,tube,-0.85,0.0,0.28,79.0
+tube crop (real),calcein_negative_07.jpg,cool_light,tube,tube,-0.85,0.0,0.19,80.1
+tube crop (real),calcein_negative_07.jpg,tight_crop,tube,tube,-0.85,0.0,0.25,86.0
+tube crop (real),calcein_positive_01.jpg,original,tube,tube,-0.85,0.0,0.17,65.0
+tube crop (real),calcein_positive_01.jpg,rot90,tube,tube,-0.85,0.0,0.18,65.0
+tube crop (real),calcein_positive_01.jpg,small_30pct,tube,tube,-0.85,0.0,0.23,63.3
+tube crop (real),calcein_positive_01.jpg,dark,tube,tube,-0.85,0.0,0.23,69.7
+tube crop (real),calcein_positive_01.jpg,bright,tube,tube,-0.763,0.146,0.21,79.2
+tube crop (real),calcein_positive_01.jpg,jpeg_q40,tube,tube,-0.825,0.042,0.15,66.8
+tube crop (real),calcein_positive_01.jpg,warm_light,tube,tube,-0.85,0.0,0.13,64.9
+tube crop (real),calcein_positive_01.jpg,cool_light,tube,tube,-0.823,0.045,0.18,65.0
+tube crop (real),calcein_positive_01.jpg,tight_crop,tube,tube,-0.85,0.0,0.16,66.8
+tube crop (real),calcein_positive_02.jpg,original,tube,tube,-0.731,0.198,0.15,52.8
+tube crop (real),calcein_positive_02.jpg,rot90,tube,tube,-0.729,0.201,0.18,52.8
+tube crop (real),calcein_positive_02.jpg,small_30pct,tube,tube,-0.691,0.265,0.23,52.9
+tube crop (real),calcein_positive_02.jpg,dark,tube,tube,-0.727,0.204,0.24,56.1
+tube crop (real),calcein_positive_02.jpg,bright,tube,tube,-0.642,0.347,0.27,67.1
+tube crop (real),calcein_positive_02.jpg,jpeg_q40,tube,tube,-0.671,0.299,0.17,54.1
+tube crop (real),calcein_positive_02.jpg,warm_light,tube,tube,-0.742,0.181,0.17,51.2
+tube crop (real),calcein_positive_02.jpg,cool_light,tube,tube,-0.662,0.313,0.17,53.7
+tube crop (real),calcein_positive_02.jpg,tight_crop,tube,tube,-0.85,0.0,0.23,51.9
+tube crop (real),calcein_positive_03.jpg,original,tube,tube,-0.85,0.0,0.23,91.0
+tube crop (real),calcein_positive_03.jpg,rot90,tube,tube,-0.85,0.0,0.33,91.1
+tube crop (real),calcein_positive_03.jpg,small_30pct,tube,tube,-0.85,0.0,0.18,88.1
+tube crop (real),calcein_positive_03.jpg,dark,tube,tube,-0.85,0.0,0.35,98.0
+tube crop (real),calcein_positive_03.jpg,bright,tube,tube,-0.85,0.0,0.42,114.1
+tube crop (real),calcein_positive_03.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.3,87.0
+tube crop (real),calcein_positive_03.jpg,warm_light,tube,tube,-0.85,0.0,0.26,92.8
+tube crop (real),calcein_positive_03.jpg,cool_light,tube,tube,-0.85,0.0,0.28,95.0
+tube crop (real),calcein_positive_03.jpg,tight_crop,tube,tube,-0.85,0.0,0.29,97.3
+tube crop (real),calcein_positive_04.jpg,original,tube,tube,-0.85,0.0,0.26,118.7
+tube crop (real),calcein_positive_04.jpg,rot90,tube,tube,-0.85,0.0,0.27,118.0
+tube crop (real),calcein_positive_04.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,110.0
+tube crop (real),calcein_positive_04.jpg,dark,tube,tube,-0.85,0.0,0.18,127.1
+tube crop (real),calcein_positive_04.jpg,bright,tube,tube,-0.836,0.024,0.25,137.8
+tube crop (real),calcein_positive_04.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.11,109.3
+tube crop (real),calcein_positive_04.jpg,warm_light,tube,tube,-0.85,0.0,0.26,118.7
+tube crop (real),calcein_positive_04.jpg,cool_light,tube,tube,-0.85,0.0,0.27,124.9
+tube crop (real),calcein_positive_04.jpg,tight_crop,tube,tube,-0.85,0.0,0.39,124.2
+tube crop (real),calcein_positive_05.jpg,original,tube,tube,-0.794,0.093,0.15,67.1
+tube crop (real),calcein_positive_05.jpg,rot90,tube,tube,-0.794,0.093,0.15,67.0
+tube crop (real),calcein_positive_05.jpg,small_30pct,tube,tube,-0.828,0.037,0.28,66.7
+tube crop (real),calcein_positive_05.jpg,dark,tube,tube,-0.811,0.066,0.19,72.0
+tube crop (real),calcein_positive_05.jpg,bright,tube,tube,-0.695,0.258,0.24,84.0
+tube crop (real),calcein_positive_05.jpg,jpeg_q40,tube,tube,-0.71,0.234,0.15,71.2
+tube crop (real),calcein_positive_05.jpg,warm_light,tube,tube,-0.809,0.069,0.17,67.0
+tube crop (real),calcein_positive_05.jpg,cool_light,tube,tube,-0.752,0.163,0.18,69.1
+tube crop (real),calcein_positive_05.jpg,tight_crop,tube,tube,-0.85,0.0,0.17,71.7
+tube crop (real),calcein_positive_06.jpg,original,tube,tube,-0.85,0.0,0.25,99.3
+tube crop (real),calcein_positive_06.jpg,rot90,tube,tube,-0.85,0.0,0.23,98.9
+tube crop (real),calcein_positive_06.jpg,small_30pct,tube,tube,-0.85,0.0,0.19,94.0
+tube crop (real),calcein_positive_06.jpg,dark,tube,tube,-0.85,0.0,0.23,105.2
+tube crop (real),calcein_positive_06.jpg,bright,tube,tube,-0.85,0.0,0.28,114.8
+tube crop (real),calcein_positive_06.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.21,100.1
+tube crop (real),calcein_positive_06.jpg,warm_light,tube,tube,-0.85,0.0,0.25,98.8
+tube crop (real),calcein_positive_06.jpg,cool_light,tube,tube,-0.85,0.0,0.24,99.8
+tube crop (real),calcein_positive_06.jpg,tight_crop,tube,tube,-0.85,0.0,0.35,102.8
+tube crop (real),calcein_positive_07.jpg,original,tube,tube,-0.85,0.0,0.23,105.2
+tube crop (real),calcein_positive_07.jpg,rot90,tube,tube,-0.85,0.0,0.22,105.2
+tube crop (real),calcein_positive_07.jpg,small_30pct,tube,tube,-0.85,0.0,0.17,102.1
+tube crop (real),calcein_positive_07.jpg,dark,tube,tube,-0.85,0.0,0.22,112.0
+tube crop (real),calcein_positive_07.jpg,bright,tube,tube,-0.85,0.0,0.15,121.1
+tube crop (real),calcein_positive_07.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.2,99.7
+tube crop (real),calcein_positive_07.jpg,warm_light,tube,tube,-0.85,0.0,0.21,105.6
+tube crop (real),calcein_positive_07.jpg,cool_light,tube,tube,-0.85,0.0,0.2,108.0
+tube crop (real),calcein_positive_07.jpg,tight_crop,tube,tube,-0.85,0.0,0.16,108.1
+tube crop (real),calcein_positive_08.jpg,original,tube,tube,-0.85,0.0,0.22,94.7
+tube crop (real),calcein_positive_08.jpg,rot90,tube,tube,-0.85,0.0,0.17,94.7
+tube crop (real),calcein_positive_08.jpg,small_30pct,tube,tube,-0.85,0.0,0.18,84.0
+tube crop (real),calcein_positive_08.jpg,dark,tube,tube,-0.85,0.0,0.18,100.2
+tube crop (real),calcein_positive_08.jpg,bright,tube,tube,-0.815,0.058,0.3,106.4
+tube crop (real),calcein_positive_08.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.2,92.3
+tube crop (real),calcein_positive_08.jpg,warm_light,tube,tube,-0.85,0.0,0.2,93.9
+tube crop (real),calcein_positive_08.jpg,cool_light,tube,tube,-0.85,0.0,0.2,94.8
+tube crop (real),calcein_positive_08.jpg,tight_crop,tube,tube,-0.85,0.0,0.28,96.8
+tube crop (real),calcein_positive_09.jpg,original,tube,tube,-0.85,0.0,0.19,97.9
+tube crop (real),calcein_positive_09.jpg,rot90,tube,tube,-0.85,0.0,0.21,97.9
+tube crop (real),calcein_positive_09.jpg,small_30pct,tube,tube,-0.85,0.0,0.3,93.3
+tube crop (real),calcein_positive_09.jpg,dark,tube,tube,-0.85,0.0,0.26,104.1
+tube crop (real),calcein_positive_09.jpg,bright,tube,tube,-0.85,0.0,0.26,113.1
+tube crop (real),calcein_positive_09.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.18,86.7
+tube crop (real),calcein_positive_09.jpg,warm_light,tube,tube,-0.85,0.0,0.21,97.8
+tube crop (real),calcein_positive_09.jpg,cool_light,tube,tube,-0.85,0.0,0.27,98.7
+tube crop (real),calcein_positive_09.jpg,tight_crop,tube,tube,-0.85,0.0,0.27,100.8
+tube crop (real),calcein_positive_10.jpg,original,tube,tube,-0.85,0.0,0.21,104.8
+tube crop (real),calcein_positive_10.jpg,rot90,tube,tube,-0.85,0.0,0.25,104.9
+tube crop (real),calcein_positive_10.jpg,small_30pct,tube,tube,-0.85,0.0,0.2,107.2
+tube crop (real),calcein_positive_10.jpg,dark,tube,tube,-0.85,0.0,0.23,111.3
+tube crop (real),calcein_positive_10.jpg,bright,tube,tube,-0.85,0.0,0.14,120.2
+tube crop (real),calcein_positive_10.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.23,102.9
+tube crop (real),calcein_positive_10.jpg,warm_light,tube,tube,-0.85,0.0,0.21,104.7
+tube crop (real),calcein_positive_10.jpg,cool_light,tube,tube,-0.85,0.0,0.24,108.2
+tube crop (real),calcein_positive_10.jpg,tight_crop,tube,tube,-0.85,0.0,0.17,108.4
+tube crop (real),xylenol_negative_01.jpg,original,tube,tube,-0.85,0.0,0.0,50.8
+tube crop (real),xylenol_negative_01.jpg,rot90,tube,tube,-0.85,0.0,0.0,51.1
+tube crop (real),xylenol_negative_01.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,51.8
+tube crop (real),xylenol_negative_01.jpg,dark,tube,tube,-0.85,0.0,0.0,54.8
+tube crop (real),xylenol_negative_01.jpg,bright,tube,tube,-0.85,0.0,0.0,63.0
+tube crop (real),xylenol_negative_01.jpg,jpeg_q40,tube,tube,-0.753,0.0,0.0,47.9
+tube crop (real),xylenol_negative_01.jpg,warm_light,tube,tube,-0.838,0.021,0.0,51.8
+tube crop (real),xylenol_negative_01.jpg,cool_light,tube,tube,-0.85,0.0,0.0,51.8
+tube crop (real),xylenol_negative_01.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,50.2
+tube crop (real),xylenol_negative_02.jpg,original,tube,tube,-0.802,0.0,0.0,48.9
+tube crop (real),xylenol_negative_02.jpg,rot90,tube,tube,-0.801,0.0,0.0,48.9
+tube crop (real),xylenol_negative_02.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,51.1
+tube crop (real),xylenol_negative_02.jpg,dark,tube,tube,-0.85,0.0,0.0,52.2
+tube crop (real),xylenol_negative_02.jpg,bright,tube,tube,-0.85,0.0,0.0,60.1
+tube crop (real),xylenol_negative_02.jpg,jpeg_q40,tube,tube,-0.584,0.0,0.0,44.2
+tube crop (real),xylenol_negative_02.jpg,warm_light,tube,tube,-0.836,0.008,0.0,49.8
+tube crop (real),xylenol_negative_02.jpg,cool_light,tube,tube,-0.814,0.0,0.0,49.2
+tube crop (real),xylenol_negative_02.jpg,tight_crop,tube,tube,-0.717,0.0,0.0,47.1
+tube crop (real),xylenol_negative_03.jpg,original,tube,tube,-0.85,0.0,0.0,73.1
+tube crop (real),xylenol_negative_03.jpg,rot90,tube,tube,-0.85,0.0,0.0,73.1
+tube crop (real),xylenol_negative_03.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,73.0
+tube crop (real),xylenol_negative_03.jpg,dark,tube,tube,-0.85,0.0,0.0,77.9
+tube crop (real),xylenol_negative_03.jpg,bright,tube,tube,-0.85,0.0,0.0,90.9
+tube crop (real),xylenol_negative_03.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,71.0
+tube crop (real),xylenol_negative_03.jpg,warm_light,tube,tube,-0.85,0.0,0.0,73.1
+tube crop (real),xylenol_negative_03.jpg,cool_light,tube,tube,-0.85,0.0,0.0,73.1
+tube crop (real),xylenol_negative_03.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,71.9
+tube crop (real),xylenol_negative_04.jpg,original,tube,tube,-0.85,0.0,0.0,84.8
+tube crop (real),xylenol_negative_04.jpg,rot90,tube,tube,-0.85,0.0,0.0,84.8
+tube crop (real),xylenol_negative_04.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,84.2
+tube crop (real),xylenol_negative_04.jpg,dark,tube,tube,-0.85,0.0,0.0,89.9
+tube crop (real),xylenol_negative_04.jpg,bright,tube,tube,-0.85,0.0,0.0,100.7
+tube crop (real),xylenol_negative_04.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,76.9
+tube crop (real),xylenol_negative_04.jpg,warm_light,tube,tube,-0.85,0.0,0.0,85.0
+tube crop (real),xylenol_negative_04.jpg,cool_light,tube,tube,-0.85,0.0,0.0,84.8
+tube crop (real),xylenol_negative_04.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,81.2
+tube crop (real),xylenol_negative_05.jpg,original,tube,tube,-0.85,0.0,0.0,84.8
+tube crop (real),xylenol_negative_05.jpg,rot90,tube,tube,-0.85,0.0,0.0,84.8
+tube crop (real),xylenol_negative_05.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,84.2
+tube crop (real),xylenol_negative_05.jpg,dark,tube,tube,-0.85,0.0,0.0,90.7
+tube crop (real),xylenol_negative_05.jpg,bright,tube,tube,-0.85,0.0,0.0,100.1
+tube crop (real),xylenol_negative_05.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,75.9
+tube crop (real),xylenol_negative_05.jpg,warm_light,tube,tube,-0.85,0.0,0.0,84.8
+tube crop (real),xylenol_negative_05.jpg,cool_light,tube,tube,-0.85,0.0,0.0,85.0
+tube crop (real),xylenol_negative_05.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,82.7
+tube crop (real),xylenol_negative_06.jpg,original,tube,tube,-0.843,0.0,0.0,49.8
+tube crop (real),xylenol_negative_06.jpg,rot90,tube,tube,-0.843,0.0,0.0,49.8
+tube crop (real),xylenol_negative_06.jpg,small_30pct,tube,tube,-0.85,0.0,0.08,52.3
+tube crop (real),xylenol_negative_06.jpg,dark,tube,tube,-0.85,0.0,0.0,53.9
+tube crop (real),xylenol_negative_06.jpg,bright,tube,tube,-0.85,0.0,0.0,61.3
+tube crop (real),xylenol_negative_06.jpg,jpeg_q40,tube,tube,-0.757,0.0,0.0,48.0
+tube crop (real),xylenol_negative_06.jpg,warm_light,tube,tube,-0.823,0.045,0.0,50.8
+tube crop (real),xylenol_negative_06.jpg,cool_light,tube,tube,-0.85,0.0,0.0,50.2
+tube crop (real),xylenol_negative_06.jpg,tight_crop,tube,tube,-0.758,0.0,0.0,48.0
+tube crop (real),xylenol_positive_01.jpg,original,tube,tube,-0.85,0.0,0.0,119.0
+tube crop (real),xylenol_positive_01.jpg,rot90,tube,tube,-0.85,0.0,0.0,119.0
+tube crop (real),xylenol_positive_01.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,113.1
+tube crop (real),xylenol_positive_01.jpg,dark,tube,tube,-0.85,0.0,0.0,127.3
+tube crop (real),xylenol_positive_01.jpg,bright,tube,tube,-0.85,0.0,0.0,123.9
+tube crop (real),xylenol_positive_01.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,125.2
+tube crop (real),xylenol_positive_01.jpg,warm_light,tube,tube,-0.85,0.0,0.0,120.1
+tube crop (real),xylenol_positive_01.jpg,cool_light,tube,tube,-0.85,0.0,0.0,121.2
+tube crop (real),xylenol_positive_01.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,117.2
+tube crop (real),xylenol_positive_02.jpg,original,tube,tube,-0.85,0.0,0.0,108.0
+tube crop (real),xylenol_positive_02.jpg,rot90,tube,tube,-0.85,0.0,0.0,108.0
+tube crop (real),xylenol_positive_02.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,107.1
+tube crop (real),xylenol_positive_02.jpg,dark,tube,tube,-0.85,0.0,0.0,115.3
+tube crop (real),xylenol_positive_02.jpg,bright,tube,tube,-0.85,0.0,0.0,113.5
+tube crop (real),xylenol_positive_02.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,108.6
+tube crop (real),xylenol_positive_02.jpg,warm_light,tube,tube,-0.85,0.0,0.0,108.7
+tube crop (real),xylenol_positive_02.jpg,cool_light,tube,tube,-0.85,0.0,0.0,109.9
+tube crop (real),xylenol_positive_02.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,105.9
+tube crop (real),xylenol_positive_03.jpg,original,tube,tube,-0.85,0.0,0.0,101.7
+tube crop (real),xylenol_positive_03.jpg,rot90,tube,tube,-0.85,0.0,0.0,101.7
+tube crop (real),xylenol_positive_03.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,104.3
+tube crop (real),xylenol_positive_03.jpg,dark,tube,tube,-0.85,0.0,0.0,108.4
+tube crop (real),xylenol_positive_03.jpg,bright,tube,tube,-0.85,0.0,0.0,106.8
+tube crop (real),xylenol_positive_03.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,109.4
+tube crop (real),xylenol_positive_03.jpg,warm_light,tube,tube,-0.85,0.0,0.0,103.0
+tube crop (real),xylenol_positive_03.jpg,cool_light,tube,tube,-0.85,0.0,0.0,103.4
+tube crop (real),xylenol_positive_03.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,100.8
+tube crop (real),xylenol_positive_04.jpg,original,tube,tube,-0.85,0.0,0.0,89.7
+tube crop (real),xylenol_positive_04.jpg,rot90,tube,tube,-0.85,0.0,0.0,90.2
+tube crop (real),xylenol_positive_04.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,88.7
+tube crop (real),xylenol_positive_04.jpg,dark,tube,tube,-0.85,0.0,0.0,94.9
+tube crop (real),xylenol_positive_04.jpg,bright,tube,tube,-0.85,0.0,0.0,90.9
+tube crop (real),xylenol_positive_04.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,85.1
+tube crop (real),xylenol_positive_04.jpg,warm_light,tube,tube,-0.85,0.0,0.0,90.1
+tube crop (real),xylenol_positive_04.jpg,cool_light,tube,tube,-0.85,0.0,0.0,90.5
+tube crop (real),xylenol_positive_04.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,86.8
+tube crop (real),xylenol_positive_05.jpg,original,tube,tube,-0.85,0.0,0.0,75.1
+tube crop (real),xylenol_positive_05.jpg,rot90,tube,tube,-0.85,0.0,0.0,75.1
+tube crop (real),xylenol_positive_05.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,72.9
+tube crop (real),xylenol_positive_05.jpg,dark,tube,tube,-0.85,0.0,0.0,80.3
+tube crop (real),xylenol_positive_05.jpg,bright,tube,tube,-0.85,0.0,0.0,84.9
+tube crop (real),xylenol_positive_05.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,70.7
+tube crop (real),xylenol_positive_05.jpg,warm_light,tube,tube,-0.85,0.0,0.0,75.2
+tube crop (real),xylenol_positive_05.jpg,cool_light,tube,tube,-0.85,0.0,0.0,75.7
+tube crop (real),xylenol_positive_05.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,74.1
+tube crop (real),xylenol_positive_06.jpg,original,tube,tube,-0.85,0.0,0.0,104.8
+tube crop (real),xylenol_positive_06.jpg,rot90,tube,tube,-0.85,0.0,0.0,104.8
+tube crop (real),xylenol_positive_06.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,108.1
+tube crop (real),xylenol_positive_06.jpg,dark,tube,tube,-0.85,0.0,0.0,111.8
+tube crop (real),xylenol_positive_06.jpg,bright,tube,tube,-0.85,0.0,0.0,123.3
+tube crop (real),xylenol_positive_06.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,110.7
+tube crop (real),xylenol_positive_06.jpg,warm_light,tube,tube,-0.85,0.0,0.0,104.2
+tube crop (real),xylenol_positive_06.jpg,cool_light,tube,tube,-0.85,0.0,0.0,108.0
+tube crop (real),xylenol_positive_06.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,104.2
+tube crop (real),xylenol_positive_07.jpg,original,tube,tube,-0.85,0.0,0.0,77.9
+tube crop (real),xylenol_positive_07.jpg,rot90,tube,tube,-0.85,0.0,0.0,77.9
+tube crop (real),xylenol_positive_07.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,78.1
+tube crop (real),xylenol_positive_07.jpg,dark,tube,tube,-0.85,0.0,0.0,83.3
+tube crop (real),xylenol_positive_07.jpg,bright,tube,tube,-0.85,0.0,0.0,96.8
+tube crop (real),xylenol_positive_07.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,71.2
+tube crop (real),xylenol_positive_07.jpg,warm_light,tube,tube,-0.85,0.0,0.0,79.1
+tube crop (real),xylenol_positive_07.jpg,cool_light,tube,tube,-0.85,0.0,0.0,79.1
+tube crop (real),xylenol_positive_07.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,75.9
+tube crop (real),xylenol_positive_08.jpg,original,tube,tube,-0.85,0.0,0.0,118.7
+tube crop (real),xylenol_positive_08.jpg,rot90,tube,tube,-0.85,0.0,0.0,118.2
+tube crop (real),xylenol_positive_08.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,113.7
+tube crop (real),xylenol_positive_08.jpg,dark,tube,tube,-0.85,0.0,0.0,126.8
+tube crop (real),xylenol_positive_08.jpg,bright,tube,tube,-0.85,0.0,0.0,124.8
+tube crop (real),xylenol_positive_08.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,121.3
+tube crop (real),xylenol_positive_08.jpg,warm_light,tube,tube,-0.85,0.0,0.0,119.3
+tube crop (real),xylenol_positive_08.jpg,cool_light,tube,tube,-0.85,0.0,0.0,121.1
+tube crop (real),xylenol_positive_08.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,117.2
+tube crop (real),xylenol_positive_09.jpg,original,tube,tube,-0.85,0.0,0.0,56.0
+tube crop (real),xylenol_positive_09.jpg,rot90,tube,tube,-0.85,0.0,0.0,56.1
+tube crop (real),xylenol_positive_09.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,56.3
+tube crop (real),xylenol_positive_09.jpg,dark,tube,tube,-0.85,0.0,0.0,60.3
+tube crop (real),xylenol_positive_09.jpg,bright,tube,tube,-0.85,0.0,0.0,70.2
+tube crop (real),xylenol_positive_09.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,60.3
+tube crop (real),xylenol_positive_09.jpg,warm_light,tube,tube,-0.85,0.0,0.0,56.9
+tube crop (real),xylenol_positive_09.jpg,cool_light,tube,tube,-0.85,0.0,0.0,56.1
+tube crop (real),xylenol_positive_09.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,54.2
+tube crop (real),xylenol_positive_10.jpg,original,tube,tube,-0.85,0.0,0.0,105.8
+tube crop (real),xylenol_positive_10.jpg,rot90,tube,tube,-0.85,0.0,0.0,105.8
+tube crop (real),xylenol_positive_10.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,105.2
+tube crop (real),xylenol_positive_10.jpg,dark,tube,tube,-0.85,0.0,0.0,112.1
+tube crop (real),xylenol_positive_10.jpg,bright,tube,tube,-0.85,0.0,0.0,109.4
+tube crop (real),xylenol_positive_10.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,112.1
+tube crop (real),xylenol_positive_10.jpg,warm_light,tube,tube,-0.85,0.0,0.0,106.9
+tube crop (real),xylenol_positive_10.jpg,cool_light,tube,tube,-0.85,0.0,0.0,107.9
+tube crop (real),xylenol_positive_10.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,104.1
+tube crop (real),xylenol_positive_11.jpg,original,tube,tube,-0.85,0.0,0.0,101.7
+tube crop (real),xylenol_positive_11.jpg,rot90,tube,tube,-0.85,0.0,0.0,101.7
+tube crop (real),xylenol_positive_11.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,98.6
+tube crop (real),xylenol_positive_11.jpg,dark,tube,tube,-0.85,0.0,0.0,107.7
+tube crop (real),xylenol_positive_11.jpg,bright,tube,tube,-0.85,0.0,0.0,99.7
+tube crop (real),xylenol_positive_11.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,106.3
+tube crop (real),xylenol_positive_11.jpg,warm_light,tube,tube,-0.85,0.0,0.0,101.7
+tube crop (real),xylenol_positive_11.jpg,cool_light,tube,tube,-0.85,0.0,0.0,103.7
+tube crop (real),xylenol_positive_11.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,102.0
+tube crop (real),xylenol_positive_12.jpg,original,tube,tube,-0.85,0.0,0.0,121.7
+tube crop (real),xylenol_positive_12.jpg,rot90,tube,tube,-0.85,0.0,0.0,121.7
+tube crop (real),xylenol_positive_12.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,120.3
+tube crop (real),xylenol_positive_12.jpg,dark,tube,tube,-0.85,0.0,0.0,129.2
+tube crop (real),xylenol_positive_12.jpg,bright,tube,tube,-0.85,0.0,0.0,126.8
+tube crop (real),xylenol_positive_12.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,122.2
+tube crop (real),xylenol_positive_12.jpg,warm_light,tube,tube,-0.85,0.0,0.0,121.9
+tube crop (real),xylenol_positive_12.jpg,cool_light,tube,tube,-0.85,0.0,0.0,125.6
+tube crop (real),xylenol_positive_12.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,119.9
+tube crop (real),xylenol_positive_13.jpg,original,tube,tube,-0.85,0.0,0.0,121.2
+tube crop (real),xylenol_positive_13.jpg,rot90,tube,tube,-0.85,0.0,0.0,121.2
+tube crop (real),xylenol_positive_13.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,121.6
+tube crop (real),xylenol_positive_13.jpg,dark,tube,tube,-0.85,0.0,0.0,129.2
+tube crop (real),xylenol_positive_13.jpg,bright,tube,tube,-0.85,0.0,0.0,128.0
+tube crop (real),xylenol_positive_13.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,120.8
+tube crop (real),xylenol_positive_13.jpg,warm_light,tube,tube,-0.85,0.0,0.0,121.9
+tube crop (real),xylenol_positive_13.jpg,cool_light,tube,tube,-0.85,0.0,0.0,123.9
+tube crop (real),xylenol_positive_13.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,120.0
+tube crop (real),xylenol_positive_14.jpg,original,tube,tube,-0.85,0.0,0.0,90.8
+tube crop (real),xylenol_positive_14.jpg,rot90,tube,tube,-0.85,0.0,0.0,90.8
+tube crop (real),xylenol_positive_14.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,93.3
+tube crop (real),xylenol_positive_14.jpg,dark,tube,tube,-0.85,0.0,0.0,97.2
+tube crop (real),xylenol_positive_14.jpg,bright,tube,tube,-0.85,0.0,0.0,100.1
+tube crop (real),xylenol_positive_14.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,98.0
+tube crop (real),xylenol_positive_14.jpg,warm_light,tube,tube,-0.85,0.0,0.0,90.8
+tube crop (real),xylenol_positive_14.jpg,cool_light,tube,tube,-0.85,0.0,0.0,92.8
+tube crop (real),xylenol_positive_14.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,87.0
+tube crop (real),xylenol_positive_15.jpg,original,tube,tube,-0.85,0.0,0.0,106.0
+tube crop (real),xylenol_positive_15.jpg,rot90,tube,tube,-0.85,0.0,0.0,106.0
+tube crop (real),xylenol_positive_15.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,109.0
+tube crop (real),xylenol_positive_15.jpg,dark,tube,tube,-0.85,0.0,0.0,113.3
+tube crop (real),xylenol_positive_15.jpg,bright,tube,tube,-0.85,0.0,0.0,121.3
+tube crop (real),xylenol_positive_15.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,103.1
+tube crop (real),xylenol_positive_15.jpg,warm_light,tube,tube,-0.85,0.0,0.0,107.3
+tube crop (real),xylenol_positive_15.jpg,cool_light,tube,tube,-0.85,0.0,0.0,109.5
+tube crop (real),xylenol_positive_15.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,102.7
+tube crop (real),xylenol_positive_16.jpg,original,tube,tube,-0.85,0.0,0.0,66.0
+tube crop (real),xylenol_positive_16.jpg,rot90,tube,tube,-0.85,0.0,0.0,66.0
+tube crop (real),xylenol_positive_16.jpg,small_30pct,tube,tube,-0.85,0.0,0.0,64.2
+tube crop (real),xylenol_positive_16.jpg,dark,tube,tube,-0.85,0.0,0.0,71.0
+tube crop (real),xylenol_positive_16.jpg,bright,tube,tube,-0.85,0.0,0.0,80.4
+tube crop (real),xylenol_positive_16.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.0,71.1
+tube crop (real),xylenol_positive_16.jpg,warm_light,tube,tube,-0.85,0.0,0.0,66.0
+tube crop (real),xylenol_positive_16.jpg,cool_light,tube,tube,-0.85,0.0,0.0,66.2
+tube crop (real),xylenol_positive_16.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,64.2
+tube rack (composite),calcein_rack_00.jpg,original,tube,tube,-0.829,0.034,0.4,106.1
+tube rack (composite),calcein_rack_00.jpg,rot90,tube,tube,-0.829,0.034,0.38,106.1
+tube rack (composite),calcein_rack_00.jpg,small_30pct,tube,tube,-0.826,0.041,0.33,106.8
+tube rack (composite),calcein_rack_00.jpg,dark,tube,tube,-0.829,0.035,0.31,114.7
+tube rack (composite),calcein_rack_00.jpg,bright,tube,tube,-0.814,0.061,0.35,118.0
+tube rack (composite),calcein_rack_00.jpg,jpeg_q40,tube,tube,-0.843,0.012,0.35,114.2
+tube rack (composite),calcein_rack_00.jpg,warm_light,tube,tube,-0.829,0.035,0.35,104.8
+tube rack (composite),calcein_rack_00.jpg,cool_light,tube,tube,-0.827,0.038,0.43,108.9
+tube rack (composite),calcein_rack_00.jpg,tight_crop,tube,tube,-0.85,0.0,0.4,97.8
+tube rack (composite),calcein_rack_02.jpg,original,tube,tube,-0.705,0.241,0.32,97.2
+tube rack (composite),calcein_rack_02.jpg,rot90,tube,tube,-0.705,0.241,0.34,97.2
+tube rack (composite),calcein_rack_02.jpg,small_30pct,tube,tube,-0.701,0.248,0.33,99.1
+tube rack (composite),calcein_rack_02.jpg,dark,tube,tube,-0.678,0.286,0.35,102.2
+tube rack (composite),calcein_rack_02.jpg,bright,tube,tube,-0.676,0.29,0.33,107.2
+tube rack (composite),calcein_rack_02.jpg,jpeg_q40,tube,tube,-0.641,0.348,0.33,94.9
+tube rack (composite),calcein_rack_02.jpg,warm_light,tube,tube,-0.678,0.287,0.33,97.7
+tube rack (composite),calcein_rack_02.jpg,cool_light,tube,tube,-0.68,0.284,0.33,103.6
+tube rack (composite),calcein_rack_02.jpg,tight_crop,tube,tube,-0.8,0.084,0.32,103.0
+tube rack (composite),calcein_rack_04.jpg,original,tube,tube,-0.743,0.178,0.38,85.2
+tube rack (composite),calcein_rack_04.jpg,rot90,tube,tube,-0.743,0.178,0.39,85.2
+tube rack (composite),calcein_rack_04.jpg,small_30pct,tube,tube,-0.742,0.18,0.36,85.6
+tube rack (composite),calcein_rack_04.jpg,dark,tube,tube,-0.71,0.233,0.38,90.9
+tube rack (composite),calcein_rack_04.jpg,bright,tube,tube,-0.741,0.181,0.39,95.7
+tube rack (composite),calcein_rack_04.jpg,jpeg_q40,tube,tube,-0.707,0.238,0.4,86.0
+tube rack (composite),calcein_rack_04.jpg,warm_light,tube,tube,-0.741,0.181,0.43,86.1
+tube rack (composite),calcein_rack_04.jpg,cool_light,tube,tube,-0.732,0.196,0.47,85.0
+tube rack (composite),calcein_rack_04.jpg,tight_crop,tube,tube,-0.81,0.066,0.45,75.0
+tube rack (composite),calcein_rack_06.jpg,original,tube,tube,-0.673,0.295,0.33,82.2
+tube rack (composite),calcein_rack_06.jpg,rot90,tube,tube,-0.673,0.295,0.35,82.2
+tube rack (composite),calcein_rack_06.jpg,small_30pct,tube,tube,-0.672,0.297,0.33,82.1
+tube rack (composite),calcein_rack_06.jpg,dark,tube,tube,-0.643,0.345,0.33,89.9
+tube rack (composite),calcein_rack_06.jpg,bright,tube,tube,-0.674,0.293,0.31,100.6
+tube rack (composite),calcein_rack_06.jpg,jpeg_q40,tube,tube,-0.708,0.236,0.34,93.0
+tube rack (composite),calcein_rack_06.jpg,warm_light,tube,tube,-0.668,0.303,0.34,81.4
+tube rack (composite),calcein_rack_06.jpg,cool_light,tube,tube,-0.663,0.311,0.33,83.0
+tube rack (composite),calcein_rack_06.jpg,tight_crop,tube,tube,-0.814,0.06,0.25,93.2
+tube rack (composite),calcein_rack_08.jpg,original,tube,tube,-0.671,0.299,0.45,76.0
+tube rack (composite),calcein_rack_08.jpg,rot90,tube,tube,-0.671,0.299,0.43,76.0
+tube rack (composite),calcein_rack_08.jpg,small_30pct,tube,tube,-0.67,0.3,0.4,76.9
+tube rack (composite),calcein_rack_08.jpg,dark,tube,tube,-0.64,0.351,0.45,81.9
+tube rack (composite),calcein_rack_08.jpg,bright,tube,tube,-0.692,0.263,0.4,86.3
+tube rack (composite),calcein_rack_08.jpg,jpeg_q40,tube,tube,-0.664,0.31,0.46,74.1
+tube rack (composite),calcein_rack_08.jpg,warm_light,tube,tube,-0.685,0.275,0.4,77.1
+tube rack (composite),calcein_rack_08.jpg,cool_light,tube,tube,-0.649,0.335,0.45,77.8
+tube rack (composite),calcein_rack_08.jpg,tight_crop,tube,tube,-0.809,0.068,0.38,85.2
+tube rack (composite),calcein_rack_10.jpg,original,tube,tube,-0.78,0.117,0.28,82.9
+tube rack (composite),calcein_rack_10.jpg,rot90,tube,tube,-0.78,0.117,0.24,82.9
+tube rack (composite),calcein_rack_10.jpg,small_30pct,tube,tube,-0.77,0.134,0.29,82.8
+tube rack (composite),calcein_rack_10.jpg,dark,tube,tube,-0.733,0.195,0.3,88.0
+tube rack (composite),calcein_rack_10.jpg,bright,tube,tube,-0.777,0.121,0.28,91.7
+tube rack (composite),calcein_rack_10.jpg,jpeg_q40,tube,tube,-0.758,0.153,0.23,81.6
+tube rack (composite),calcein_rack_10.jpg,warm_light,tube,tube,-0.767,0.138,0.24,82.0
+tube rack (composite),calcein_rack_10.jpg,cool_light,tube,tube,-0.769,0.136,0.28,82.0
+tube rack (composite),calcein_rack_10.jpg,tight_crop,tube,tube,-0.845,0.008,0.3,82.8
+tube rack (composite),calcein_rack_12.jpg,original,tube,tube,-0.694,0.26,0.42,86.8
+tube rack (composite),calcein_rack_12.jpg,rot90,tube,tube,-0.694,0.26,0.4,86.8
+tube rack (composite),calcein_rack_12.jpg,small_30pct,tube,tube,-0.694,0.261,0.36,85.8
+tube rack (composite),calcein_rack_12.jpg,dark,tube,tube,-0.671,0.298,0.44,91.8
+tube rack (composite),calcein_rack_12.jpg,bright,tube,tube,-0.685,0.274,0.42,81.8
+tube rack (composite),calcein_rack_12.jpg,jpeg_q40,tube,tube,-0.637,0.355,0.38,83.3
+tube rack (composite),calcein_rack_12.jpg,warm_light,tube,tube,-0.574,0.46,0.39,86.2
+tube rack (composite),calcein_rack_12.jpg,cool_light,tube,tube,-0.658,0.319,0.39,87.0
+tube rack (composite),calcein_rack_12.jpg,tight_crop,tube,tube,-0.795,0.091,0.42,92.3
+tube rack (composite),calcein_rack_14.jpg,original,tube,tube,-0.722,0.213,0.28,106.8
+tube rack (composite),calcein_rack_14.jpg,rot90,tube,tube,-0.725,0.209,0.29,107.4
+tube rack (composite),calcein_rack_14.jpg,small_30pct,tube,tube,-0.72,0.217,0.25,106.5
+tube rack (composite),calcein_rack_14.jpg,dark,tube,tube,-0.695,0.259,0.33,112.9
+tube rack (composite),calcein_rack_14.jpg,bright,tube,tube,-0.772,0.13,0.24,91.7
+tube rack (composite),calcein_rack_14.jpg,jpeg_q40,tube,tube,-0.671,0.298,0.25,103.8
+tube rack (composite),calcein_rack_14.jpg,warm_light,tube,tube,-0.567,0.472,0.28,106.8
+tube rack (composite),calcein_rack_14.jpg,cool_light,tube,tube,-0.7,0.249,0.24,110.7
+tube rack (composite),calcein_rack_14.jpg,tight_crop,tube,tube,-0.832,0.03,0.2,110.7
+tube rack (composite),calcein_rack_16.jpg,original,tube,tube,-0.588,0.436,0.36,100.1
+tube rack (composite),calcein_rack_16.jpg,rot90,tube,tube,-0.588,0.436,0.32,100.1
+tube rack (composite),calcein_rack_16.jpg,small_30pct,tube,tube,-0.59,0.433,0.34,99.8
+tube rack (composite),calcein_rack_16.jpg,dark,tube,tube,-0.513,0.561,0.31,103.7
+tube rack (composite),calcein_rack_16.jpg,bright,tube,tube,-0.633,0.361,0.33,103.2
+tube rack (composite),calcein_rack_16.jpg,jpeg_q40,tube,tube,-0.542,0.513,0.29,97.2
+tube rack (composite),calcein_rack_16.jpg,warm_light,tube,tube,-0.533,0.528,0.33,99.8
+tube rack (composite),calcein_rack_16.jpg,cool_light,tube,tube,-0.568,0.47,0.32,105.9
+tube rack (composite),calcein_rack_16.jpg,tight_crop,tube,tube,-0.793,0.096,0.34,114.6
+tube rack (composite),calcein_rack_18.jpg,original,tube,tube,-0.695,0.258,0.41,87.4
+tube rack (composite),calcein_rack_18.jpg,rot90,tube,tube,-0.695,0.258,0.37,87.4
+tube rack (composite),calcein_rack_18.jpg,small_30pct,tube,tube,-0.692,0.263,0.41,87.0
+tube rack (composite),calcein_rack_18.jpg,dark,tube,tube,-0.674,0.294,0.41,91.9
+tube rack (composite),calcein_rack_18.jpg,bright,tube,tube,-0.674,0.294,0.32,94.3
+tube rack (composite),calcein_rack_18.jpg,jpeg_q40,tube,tube,-0.725,0.209,0.37,93.7
+tube rack (composite),calcein_rack_18.jpg,warm_light,tube,tube,-0.635,0.358,0.38,87.2
+tube rack (composite),calcein_rack_18.jpg,cool_light,tube,tube,-0.664,0.31,0.41,87.3
+tube rack (composite),calcein_rack_18.jpg,tight_crop,tube,tube,-0.801,0.082,0.43,93.3
+tube rack (composite),calcein_rack_20.jpg,original,tube,tube,-0.695,0.259,0.35,94.9
+tube rack (composite),calcein_rack_20.jpg,rot90,tube,tube,-0.695,0.259,0.3,94.9
+tube rack (composite),calcein_rack_20.jpg,small_30pct,tube,tube,-0.694,0.26,0.37,94.1
+tube rack (composite),calcein_rack_20.jpg,dark,tube,tube,-0.677,0.289,0.31,96.1
+tube rack (composite),calcein_rack_20.jpg,bright,tube,tube,-0.764,0.143,0.36,96.6
+tube rack (composite),calcein_rack_20.jpg,jpeg_q40,tube,tube,-0.688,0.271,0.35,92.7
+tube rack (composite),calcein_rack_20.jpg,warm_light,tube,tube,-0.71,0.233,0.36,90.1
+tube rack (composite),calcein_rack_20.jpg,cool_light,tube,tube,-0.672,0.297,0.31,92.9
+tube rack (composite),calcein_rack_20.jpg,tight_crop,tube,tube,-0.671,0.299,0.25,88.4
+tube rack (composite),calcein_rack_22.jpg,original,tube,tube,-0.531,0.531,0.26,67.9
+tube rack (composite),calcein_rack_22.jpg,rot90,tube,tube,-0.531,0.531,0.32,67.9
+tube rack (composite),calcein_rack_22.jpg,small_30pct,tube,tube,-0.529,0.535,0.25,67.3
+tube rack (composite),calcein_rack_22.jpg,dark,tube,tube,-0.503,0.578,0.28,71.1
+tube rack (composite),calcein_rack_22.jpg,bright,tube,tube,-0.52,0.551,0.19,82.2
+tube rack (composite),calcein_rack_22.jpg,jpeg_q40,tube,tube,-0.49,0.6,0.24,65.2
+tube rack (composite),calcein_rack_22.jpg,warm_light,tube,tube,-0.437,0.689,0.33,66.9
+tube rack (composite),calcein_rack_22.jpg,cool_light,tube,tube,-0.5,0.584,0.3,69.0
+tube rack (composite),calcein_rack_22.jpg,tight_crop,tube,tube,-0.738,0.187,0.26,72.2
+tube rack (composite),xylenol_rack_01.jpg,original,tube,tube,-0.85,0.0,0.32,134.7
+tube rack (composite),xylenol_rack_01.jpg,rot90,tube,tube,-0.85,0.0,0.17,134.7
+tube rack (composite),xylenol_rack_01.jpg,small_30pct,tube,tube,-0.85,0.0,0.17,134.0
+tube rack (composite),xylenol_rack_01.jpg,dark,tube,tube,-0.85,0.0,0.33,143.6
+tube rack (composite),xylenol_rack_01.jpg,bright,tube,tube,-0.85,0.0,0.0,133.7
+tube rack (composite),xylenol_rack_01.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.25,130.9
+tube rack (composite),xylenol_rack_01.jpg,warm_light,tube,tube,-0.85,0.0,0.21,135.7
+tube rack (composite),xylenol_rack_01.jpg,cool_light,tube,tube,-0.85,0.0,0.19,136.1
+tube rack (composite),xylenol_rack_01.jpg,tight_crop,tube,tube,-0.85,0.0,0.06,135.3
+tube rack (composite),xylenol_rack_03.jpg,original,tube,tube,-0.85,0.0,0.25,109.3
+tube rack (composite),xylenol_rack_03.jpg,rot90,tube,tube,-0.85,0.0,0.24,109.3
+tube rack (composite),xylenol_rack_03.jpg,small_30pct,tube,tube,-0.85,0.0,0.2,109.9
+tube rack (composite),xylenol_rack_03.jpg,dark,tube,tube,-0.85,0.0,0.26,115.7
+tube rack (composite),xylenol_rack_03.jpg,bright,tube,tube,-0.85,0.0,0.24,126.8
+tube rack (composite),xylenol_rack_03.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.21,109.9
+tube rack (composite),xylenol_rack_03.jpg,warm_light,tube,tube,-0.85,0.0,0.24,109.5
+tube rack (composite),xylenol_rack_03.jpg,cool_light,tube,tube,-0.85,0.0,0.18,109.8
+tube rack (composite),xylenol_rack_03.jpg,tight_crop,tube,tube,-0.85,0.0,0.31,111.2
+tube rack (composite),xylenol_rack_05.jpg,original,tube,tube,-0.85,0.0,0.23,80.3
+tube rack (composite),xylenol_rack_05.jpg,rot90,tube,tube,-0.85,0.0,0.2,80.2
+tube rack (composite),xylenol_rack_05.jpg,small_30pct,tube,tube,-0.85,0.0,0.25,80.1
+tube rack (composite),xylenol_rack_05.jpg,dark,tube,tube,-0.85,0.0,0.34,85.7
+tube rack (composite),xylenol_rack_05.jpg,bright,tube,tube,-0.85,0.0,0.07,83.3
+tube rack (composite),xylenol_rack_05.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.22,80.7
+tube rack (composite),xylenol_rack_05.jpg,warm_light,tube,tube,-0.797,0.088,0.25,80.6
+tube rack (composite),xylenol_rack_05.jpg,cool_light,tube,tube,-0.85,0.0,0.23,80.5
+tube rack (composite),xylenol_rack_05.jpg,tight_crop,tube,tube,-0.85,0.0,0.26,82.1
+tube rack (composite),xylenol_rack_07.jpg,original,tube,tube,-0.85,0.0,0.13,125.9
+tube rack (composite),xylenol_rack_07.jpg,rot90,tube,tube,-0.85,0.0,0.21,127.3
+tube rack (composite),xylenol_rack_07.jpg,small_30pct,tube,tube,-0.85,0.0,0.17,125.9
+tube rack (composite),xylenol_rack_07.jpg,dark,tube,tube,-0.85,0.0,0.15,136.3
+tube rack (composite),xylenol_rack_07.jpg,bright,tube,tube,-0.85,0.0,0.03,134.1
+tube rack (composite),xylenol_rack_07.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.09,126.9
+tube rack (composite),xylenol_rack_07.jpg,warm_light,tube,tube,-0.85,0.0,0.17,128.1
+tube rack (composite),xylenol_rack_07.jpg,cool_light,tube,tube,-0.85,0.0,0.19,126.8
+tube rack (composite),xylenol_rack_07.jpg,tight_crop,tube,tube,-0.85,0.0,0.0,126.2
+tube rack (composite),xylenol_rack_09.jpg,original,tube,tube,-0.85,0.0,0.08,121.6
+tube rack (composite),xylenol_rack_09.jpg,rot90,tube,tube,-0.85,0.0,0.06,121.6
+tube rack (composite),xylenol_rack_09.jpg,small_30pct,tube,tube,-0.85,0.0,0.07,122.0
+tube rack (composite),xylenol_rack_09.jpg,dark,tube,tube,-0.85,0.0,0.16,129.0
+tube rack (composite),xylenol_rack_09.jpg,bright,tube,tube,-0.85,0.0,0.0,103.3
+tube rack (composite),xylenol_rack_09.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.08,118.8
+tube rack (composite),xylenol_rack_09.jpg,warm_light,tube,tube,-0.85,0.0,0.01,116.8
+tube rack (composite),xylenol_rack_09.jpg,cool_light,tube,tube,-0.85,0.0,0.06,122.2
+tube rack (composite),xylenol_rack_09.jpg,tight_crop,tube,tube,-0.85,0.0,0.02,121.0
+tube rack (composite),xylenol_rack_11.jpg,original,tube,tube,-0.85,0.0,0.18,123.1
+tube rack (composite),xylenol_rack_11.jpg,rot90,tube,tube,-0.85,0.0,0.18,123.1
+tube rack (composite),xylenol_rack_11.jpg,small_30pct,tube,tube,-0.85,0.0,0.18,122.8
+tube rack (composite),xylenol_rack_11.jpg,dark,tube,tube,-0.85,0.0,0.16,131.8
+tube rack (composite),xylenol_rack_11.jpg,bright,tube,tube,-0.85,0.0,0.14,125.3
+tube rack (composite),xylenol_rack_11.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.2,123.7
+tube rack (composite),xylenol_rack_11.jpg,warm_light,tube,tube,-0.85,0.0,0.12,124.0
+tube rack (composite),xylenol_rack_11.jpg,cool_light,tube,tube,-0.85,0.0,0.15,123.0
+tube rack (composite),xylenol_rack_11.jpg,tight_crop,tube,tube,-0.85,0.0,0.14,124.1
+tube rack (composite),xylenol_rack_13.jpg,original,tube,tube,-0.85,0.0,0.13,106.9
+tube rack (composite),xylenol_rack_13.jpg,rot90,tube,tube,-0.85,0.0,0.12,107.1
+tube rack (composite),xylenol_rack_13.jpg,small_30pct,tube,tube,-0.85,0.0,0.17,107.2
+tube rack (composite),xylenol_rack_13.jpg,dark,tube,tube,-0.85,0.0,0.17,114.0
+tube rack (composite),xylenol_rack_13.jpg,bright,tube,tube,-0.85,0.0,0.0,94.8
+tube rack (composite),xylenol_rack_13.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.2,108.8
+tube rack (composite),xylenol_rack_13.jpg,warm_light,tube,tube,-0.85,0.0,0.13,99.1
+tube rack (composite),xylenol_rack_13.jpg,cool_light,tube,tube,-0.85,0.0,0.14,107.8
+tube rack (composite),xylenol_rack_13.jpg,tight_crop,tube,tube,-0.85,0.0,0.22,109.5
+tube rack (composite),xylenol_rack_15.jpg,original,tube,tube,-0.85,0.0,0.27,119.2
+tube rack (composite),xylenol_rack_15.jpg,rot90,tube,tube,-0.85,0.0,0.29,119.2
+tube rack (composite),xylenol_rack_15.jpg,small_30pct,tube,tube,-0.85,0.0,0.25,118.0
+tube rack (composite),xylenol_rack_15.jpg,dark,tube,tube,-0.85,0.0,0.44,126.9
+tube rack (composite),xylenol_rack_15.jpg,bright,tube,tube,-0.85,0.0,0.21,106.0
+tube rack (composite),xylenol_rack_15.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.19,119.5
+tube rack (composite),xylenol_rack_15.jpg,warm_light,tube,tube,-0.85,0.0,0.25,117.8
+tube rack (composite),xylenol_rack_15.jpg,cool_light,tube,tube,-0.85,0.0,0.15,120.3
+tube rack (composite),xylenol_rack_15.jpg,tight_crop,tube,tube,-0.85,0.0,0.3,118.9
+tube rack (composite),xylenol_rack_17.jpg,original,tube,tube,-0.85,0.0,0.15,122.7
+tube rack (composite),xylenol_rack_17.jpg,rot90,tube,tube,-0.85,0.0,0.22,122.7
+tube rack (composite),xylenol_rack_17.jpg,small_30pct,tube,tube,-0.85,0.0,0.18,127.9
+tube rack (composite),xylenol_rack_17.jpg,dark,tube,tube,-0.85,0.0,0.2,136.1
+tube rack (composite),xylenol_rack_17.jpg,bright,tube,tube,-0.85,0.0,0.18,127.2
+tube rack (composite),xylenol_rack_17.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.17,129.1
+tube rack (composite),xylenol_rack_17.jpg,warm_light,tube,tube,-0.85,0.0,0.19,122.8
+tube rack (composite),xylenol_rack_17.jpg,cool_light,tube,tube,-0.85,0.0,0.17,125.0
+tube rack (composite),xylenol_rack_17.jpg,tight_crop,tube,tube,-0.85,0.0,0.2,126.7
+tube rack (composite),xylenol_rack_19.jpg,original,tube,tube,-0.85,0.0,0.11,126.9
+tube rack (composite),xylenol_rack_19.jpg,rot90,tube,tube,-0.85,0.0,0.17,126.9
+tube rack (composite),xylenol_rack_19.jpg,small_30pct,tube,tube,-0.85,0.0,0.2,126.8
+tube rack (composite),xylenol_rack_19.jpg,dark,tube,tube,-0.85,0.0,0.2,137.0
+tube rack (composite),xylenol_rack_19.jpg,bright,tube,tube,-0.85,0.0,0.17,119.2
+tube rack (composite),xylenol_rack_19.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.24,128.4
+tube rack (composite),xylenol_rack_19.jpg,warm_light,tube,tube,-0.85,0.0,0.17,127.7
+tube rack (composite),xylenol_rack_19.jpg,cool_light,tube,tube,-0.85,0.0,0.27,127.6
+tube rack (composite),xylenol_rack_19.jpg,tight_crop,tube,tube,-0.85,0.0,0.22,97.0
+tube rack (composite),xylenol_rack_21.jpg,original,tube,tube,-0.85,0.0,0.31,103.2
+tube rack (composite),xylenol_rack_21.jpg,rot90,tube,tube,-0.85,0.0,0.38,103.2
+tube rack (composite),xylenol_rack_21.jpg,small_30pct,tube,tube,-0.85,0.0,0.34,102.7
+tube rack (composite),xylenol_rack_21.jpg,dark,tube,tube,-0.85,0.0,0.34,109.7
+tube rack (composite),xylenol_rack_21.jpg,bright,tube,tube,-0.85,0.0,0.0,108.8
+tube rack (composite),xylenol_rack_21.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.37,101.2
+tube rack (composite),xylenol_rack_21.jpg,warm_light,tube,tube,-0.85,0.0,0.32,103.7
+tube rack (composite),xylenol_rack_21.jpg,cool_light,tube,tube,-0.85,0.0,0.36,102.7
+tube rack (composite),xylenol_rack_21.jpg,tight_crop,tube,tube,-0.85,0.0,0.31,95.8
+tube rack (composite),xylenol_rack_23.jpg,original,tube,tube,-0.85,0.0,0.2,116.3
+tube rack (composite),xylenol_rack_23.jpg,rot90,tube,tube,-0.85,0.0,0.2,116.3
+tube rack (composite),xylenol_rack_23.jpg,small_30pct,tube,tube,-0.85,0.0,0.2,115.1
+tube rack (composite),xylenol_rack_23.jpg,dark,tube,tube,-0.85,0.0,0.3,119.3
+tube rack (composite),xylenol_rack_23.jpg,bright,tube,tube,-0.85,0.0,0.01,94.2
+tube rack (composite),xylenol_rack_23.jpg,jpeg_q40,tube,tube,-0.85,0.0,0.22,113.8
+tube rack (composite),xylenol_rack_23.jpg,warm_light,tube,tube,-0.85,0.0,0.23,103.0
+tube rack (composite),xylenol_rack_23.jpg,cool_light,tube,tube,-0.85,0.0,0.2,116.3
+tube rack (composite),xylenol_rack_23.jpg,tight_crop,tube,tube,-0.85,0.0,0.12,117.7

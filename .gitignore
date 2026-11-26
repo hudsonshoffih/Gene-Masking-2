@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# OS / IDE / tools
+.DS_Store
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.claude/
+
+# Logs, runs, outputs
+*.log
+*.tmp
+runs/
+output/
+logs/
+
+# Models: keep only the trained disc detector the dashboard needs
+*.pt
+*.onnx
+!model/weights/disc_detector.pt
+
+# Data: keep the small reference sets; raw Drive downloads and the
+# generated YOLO dataset (rebuilt by scripts/train_disc_detector.py) are local only
+data/raw/
+data/paper_yolo/

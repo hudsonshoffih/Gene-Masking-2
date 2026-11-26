@@ -1,0 +1,236 @@
+[
+ {
+  "file": "data/tube/calcein_negative/calcein_negative_01.jpg",
+  "label": "calcein_negative",
+  "source": "calcein/Calcein negative/NEg 10.jpg",
+  "md5": "603109ded8b9436dd1efeaf2be0390ff"
+ },
+ {
+  "file": "data/tube/calcein_negative/calcein_negative_02.jpg",
+  "label": "calcein_negative",
+  "source": "calcein/Calcein negative/NEg 3.jpg",
+  "md5": "ed0f899d78eece296a5ed6227eb683cc"
+ },
+ {
+  "file": "data/tube/calcein_negative/calcein_negative_03.jpg",
+  "label": "calcein_negative",
+  "source": "calcein/Calcein negative/NEg 34.jpg",
+  "md5": "ed41e29aa89eb26b10665399456f5bc4"
+ },
+ {
+  "file": "data/tube/calcein_negative/calcein_negative_04.jpg",
+  "label": "calcein_negative",
+  "source": "calcein/Calcein negative/NEg 45.jpg",
+  "md5": "52ec55c5a9a3b5a41e5f2c9a14a918b5"
+ },
+ {
+  "file": "data/tube/calcein_negative/calcein_negative_05.jpg",
+  "label": "calcein_negative",
+  "source": "calcein/Calcein negative/Neg 11.jpg",
+  "md5": "2e5b28af30a937df67934c9e73f92550"
+ },
+ {
+  "file": "data/tube/calcein_negative/calcein_negative_06.jpg",
+  "label": "calcein_negative",
+  "source": "calcein/Calcein negative/Neg 18.jpg",
+  "md5": "ebace9ce3b68debc7bd2e4e85ddea227"
+ },
+ {
+  "file": "data/tube/calcein_negative/calcein_negative_07.jpg",
+  "label": "calcein_negative",
+  "source": "calcein/Calcein negative/Neg 36.jpg",
+  "md5": "66a74b143f9bbe0c665e673df59c8a2c"
+ },
+ {
+  "file": "data/tube/calcein_positive/calcein_positive_01.jpg",
+  "label": "calcein_positive",
+  "source": "calcein/Calcein positive/Picture28.jpg",
+  "md5": "0c62d96cd6748a6f8c59bbc251402938"
+ },
+ {
+  "file": "data/tube/calcein_positive/calcein_positive_02.jpg",
+  "label": "calcein_positive",
+  "source": "calcein/Calcein positive/Picture29.jpg",
+  "md5": "ba7742942f0675767e2fedcc5480cda3"
+ },
+ {
+  "file": "data/tube/calcein_positive/calcein_positive_03.jpg",
+  "label": "calcein_positive",
+  "source": "calcein/Calcein positive/Picture30.jpg",
+  "md5": "3ef17353a919a61041646c9a1bcb9c25"
+ },
+ {
+  "file": "data/tube/calcein_positive/calcein_positive_04.jpg",
+  "label": "calcein_positive",
+  "source": "calcein/Calcein positive/Picture31.jpg",
+  "md5": "19c6507c16961ea60b0a16d76b2a95c9"
+ },
+ {
+  "file": "data/tube/calcein_positive/calcein_positive_05.jpg",
+  "label": "calcein_positive",
+  "source": "calcein/Calcein positive/Picture32.jpg",
+  "md5": "f0a8ca4a5e87333c07ad9e991323c605"
+ },
+ {
+  "file": "data/tube/calcein_positive/calcein_positive_06.jpg",
+  "label": "calcein_positive",
+  "source": "calcein/Calcein positive/Picture33.jpg",
+  "md5": "37e544debe3d9d920c40a88189c073f2"
+ },
+ {
+  "file": "data/tube/calcein_positive/calcein_positive_07.jpg",
+  "label": "calcein_positive",
+  "source": "calcein/Calcein positive/Picture34.jpg",
+  "md5": "4d57b7a2aab530644da5a2cd6dae53a6"
+ },
+ {
+  "file": "data/tube/calcein_positive/calcein_positive_08.jpg",
+  "label": "calcein_positive",
+  "source": "calcein/Calcein positive/Picture35.jpg",
+  "md5": "aeecdad4cd7c596d925200ddd4d64faa"
+ },
+ {
+  "file": "data/tube/calcein_positive/calcein_positive_09.jpg",
+  "label": "calcein_positive",
+  "source": "calcein/Calcein positive/pos 16.jpg",
+  "md5": "ee1522c2db866e727e391fbd172ce971"
+ },
+ {
+  "file": "data/tube/calcein_positive/calcein_positive_10.jpg",
+  "label": "calcein_positive",
+  "source": "calcein/Calcein positive/pos 2.jpg",
+  "md5": "f3631d4d699d1eff6bb17df015c1067a"
+ },
+ {
+  "file": "data/tube/xylenol_negative/xylenol_negative_01.jpg",
+  "label": "xylenol_negative",
+  "source": "xylenol/Negative/NEg 37.jpg",
+  "md5": "8b6535a97b801318849fe64aa8988559"
+ },
+ {
+  "file": "data/tube/xylenol_negative/xylenol_negative_02.jpg",
+  "label": "xylenol_negative",
+  "source": "xylenol/Negative/NEg 41.jpg",
+  "md5": "8d0483035508e943504cdf61de6a2fc1"
+ },
+ {
+  "file": "data/tube/xylenol_negative/xylenol_negative_03.jpg",
+  "label": "xylenol_negative",
+  "source": "xylenol/Negative/Ne 13.jpg",
+  "md5": "362f0e9bd8f2f95adb30c9b18bf6b283"
+ },
+ {
+  "file": "data/tube/xylenol_negative/xylenol_negative_04.jpg",
+  "label": "xylenol_negative",
+  "source": "xylenol/Negative/Ne 16.jpg",
+  "md5": "bd56513a311ca8bf472e21347f38c519"
+ },
+ {
+  "file": "data/tube/xylenol_negative/xylenol_negative_05.jpg",
+  "label": "xylenol_negative",
+  "source": "xylenol/Negative/Neg 12.jpg",
+  "md5": "81dff089d299d926b7b61ca56926e077"
+ },
+ {
+  "file": "data/tube/xylenol_negative/xylenol_negative_06.jpg",
+  "label": "xylenol_negative",
+  "source": "xylenol/Negative/Neg 21.jpg",
+  "md5": "f5dfa01ac1c056604c90c63ad77f477d"
+ },
+ {
+  "file": "data/tube/xylenol_positive/xylenol_positive_01.jpg",
+  "label": "xylenol_positive",
+  "source": "xylenol/Positive/Picture1.jpg",
+  "md5": "25064a4fe9486f5d22707a61d8462fc8"
+ },
+ {
+  "file": "data/tube/xylenol_positive/xylenol_positive_02.jpg",
+  "label": "xylenol_positive",
+  "source": "xylenol/Positive/Picture10.jpg",
+  "md5": "e7975c5bdb4c62aeb0a42586c14d2dbf"
+ },
+ {
+  "file": "data/tube/xylenol_positive/xylenol_positive_03.jpg",
+  "label": "xylenol_positive",
+  "source": "xylenol/Positive/Picture11.jpg",
+  "md5": "c3a96a75cc80dca03907aa57c975d3db"
+ },
+ {
+  "file": "data/tube/xylenol_positive/xylenol_positive_04.jpg",
+  "label": "xylenol_positive",
+  "source": "xylenol/Positive/Picture12.jpg",
+  "md5": "2c2cefeec37f0648ea0c85797747f93e"
+ },
+ {
+  "file": "data/tube/xylenol_positive/xylenol_positive_05.jpg",
+  "label": "xylenol_positive",
+  "source": "xylenol/Positive/Picture13.jpg",
+  "md5": "67137e374a19c66eb63c0dc2e43950c1"
+ },
+ {
+  "file": "data/tube/xylenol_positive/xylenol_positive_06.jpg",
+  "label": "xylenol_positive",
+  "source": "xylenol/Positive/Picture14.jpg",
+  "md5": "cb38fc50635a0736aa742f6f505c5040"
+ },
+ {
+  "file": "data/tube/xylenol_positive/xylenol_positive_07.jpg",
+  "label": "xylenol_positive",
+  "source": "xylenol/Positive/Picture15.jpg",
+  "md5": "d4c9250c60cdb3cfb6137f34f138f1ac"
+ },
+ {
+  "file": "data/tube/xylenol_positive/xylenol_positive_08.jpg",
+  "label": "xylenol_positive",
+  "source": "xylenol/Positive/Picture16.jpg",
+  "md5": "89ed777219a016c9f67b4f690e818f0f"
+ },
+ {
+  "file": "data/tube/xylenol_positive/xylenol_positive_09.jpg",
+  "label": "xylenol_positive",
+  "source": "xylenol/Positive/Picture23.jpg",
+  "md5": "f4fe76693d1a13681d51ab0f42de563b"
+ },
+ {
+  "file": "data/tube/xylenol_positive/xylenol_positive_10.jpg",
+  "label": "xylenol_positive",
+  "source": "xylenol/Positive/Picture26.jpg",
+  "md5": "dffe31514d752d892372020ac0a6130e"
+ },
+ {
+  "file": "data/tube/xylenol_positive/xylenol_positive_11.jpg",
+  "label": "xylenol_positive",
+  "source": "xylenol/Positive/Picture27.jpg",
+  "md5": "8d8132c1a02127b6e96499029e52e426"
+ },
+ {
+  "file": "data/tube/xylenol_positive/xylenol_positive_12.jpg",
+  "label": "xylenol_positive",
+  "source": "xylenol/Positive/Picture28.jpg",
+  "md5": "ee2b200e69275ecb0f9c3447e95664d8"
+ },
+ {
+  "file": "data/tube/xylenol_positive/xylenol_positive_13.jpg",
+  "label": "xylenol_positive",
+  "source": "xylenol/Positive/Picture29.jpg",
+  "md5": "f392526c007a60352c1109368a7ba8cf"
+ },
+ {
+  "file": "data/tube/xylenol_positive/xylenol_positive_14.jpg",
+  "label": "xylenol_positive",
+  "source": "xylenol/Positive/Picture30.jpg",
+  "md5": "d6b5eabf4e52328e0118693f234f4f61"
+ },
+ {
+  "file": "data/tube/xylenol_positive/xylenol_positive_15.jpg",
+  "label": "xylenol_positive",
+  "source": "xylenol/Positive/Picture31.jpg",
+  "md5": "c0fe3896ec76b585812fe69eeb26e876"
+ },
+ {
+  "file": "data/tube/xylenol_positive/xylenol_positive_16.jpg",
+  "label": "xylenol_positive",
+  "source": "xylenol/Positive/Picture32.jpg",
+  "md5": "90c47218b01c468ce2d6c0a01adcbb0f"
+ }
+]

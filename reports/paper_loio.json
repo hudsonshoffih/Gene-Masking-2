@@ -1,0 +1,779 @@
+[
+ {
+  "image": "ompA-Sensitivity-paper_jpg.rf.5846092551464b2221aa12e6b3de05ea.jpg",
+  "gt": 8,
+  "found": 8,
+  "extra": 0,
+  "correct": 8,
+  "borderline": 0,
+  "wrong": 0,
+  "iou50": 8,
+  "conditions": {
+   "clean": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "dim": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "bright": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "overexposed (retake)": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "warm (tungsten)": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "cool (daylight)": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "uneven light": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "shadow": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "blur": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "noise": {
+    "gt": 8,
+    "found": 5,
+    "extra": 0,
+    "correct": 5,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 5
+   },
+   "jpeg q35": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   }
+  }
+ },
+ {
+  "image": "polA-Sensitivity-paper_jpg.rf.65092e56c9a3684a5f5287a339119d98.jpg",
+  "gt": 8,
+  "found": 8,
+  "extra": 0,
+  "correct": 8,
+  "borderline": 0,
+  "wrong": 0,
+  "iou50": 7,
+  "conditions": {
+   "clean": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 7
+   },
+   "dim": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 7
+   },
+   "bright": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 7
+   },
+   "overexposed (retake)": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 7
+   },
+   "warm (tungsten)": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 7
+   },
+   "cool (daylight)": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 7
+   },
+   "uneven light": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 7
+   },
+   "shadow": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 7
+   },
+   "blur": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "noise": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 7,
+    "borderline": 1,
+    "wrong": 0,
+    "iou50": 7
+   },
+   "jpeg q35": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   }
+  }
+ },
+ {
+  "image": "polA-Specificity-paper_jpg.rf.53af524d91925f53145f2942ee701ab3.jpg",
+  "gt": 8,
+  "found": 8,
+  "extra": 0,
+  "correct": 8,
+  "borderline": 0,
+  "wrong": 0,
+  "iou50": 8,
+  "conditions": {
+   "clean": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "dim": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "bright": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "overexposed (retake)": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "warm (tungsten)": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "cool (daylight)": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "uneven light": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "shadow": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "blur": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "noise": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "jpeg q35": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   }
+  }
+ },
+ {
+  "image": "porA-sensitivity-paper_jpg.rf.371f464c1f0667f55271dfceeee7af80.jpg",
+  "gt": 8,
+  "found": 8,
+  "extra": 0,
+  "correct": 7,
+  "borderline": 1,
+  "wrong": 0,
+  "iou50": 7,
+  "conditions": {
+   "clean": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 7,
+    "borderline": 1,
+    "wrong": 0,
+    "iou50": 7
+   },
+   "dim": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 7,
+    "borderline": 1,
+    "wrong": 0,
+    "iou50": 6
+   },
+   "bright": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 7,
+    "borderline": 1,
+    "wrong": 0,
+    "iou50": 7
+   },
+   "overexposed (retake)": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 7
+   },
+   "warm (tungsten)": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 7,
+    "borderline": 1,
+    "wrong": 0,
+    "iou50": 6
+   },
+   "cool (daylight)": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 7,
+    "borderline": 1,
+    "wrong": 0,
+    "iou50": 6
+   },
+   "uneven light": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 7,
+    "borderline": 1,
+    "wrong": 0,
+    "iou50": 7
+   },
+   "shadow": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 7,
+    "borderline": 1,
+    "wrong": 0,
+    "iou50": 7
+   },
+   "blur": {
+    "gt": 8,
+    "found": 6,
+    "extra": 0,
+    "correct": 6,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 6
+   },
+   "noise": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 7,
+    "borderline": 1,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "jpeg q35": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 7,
+    "borderline": 1,
+    "wrong": 0,
+    "iou50": 8
+   }
+  }
+ },
+ {
+  "image": "porA-specificity-1-_jpg.rf.bc43d1861a7a4adb7ff332942da1eed7.jpg",
+  "gt": 8,
+  "found": 8,
+  "extra": 0,
+  "correct": 8,
+  "borderline": 0,
+  "wrong": 0,
+  "iou50": 6,
+  "conditions": {
+   "clean": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 6
+   },
+   "dim": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 6
+   },
+   "bright": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 5
+   },
+   "overexposed (retake)": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   },
+   "warm (tungsten)": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 5
+   },
+   "cool (daylight)": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 6
+   },
+   "uneven light": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 6
+   },
+   "shadow": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 6
+   },
+   "blur": {
+    "gt": 8,
+    "found": 7,
+    "extra": 0,
+    "correct": 7,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 7
+   },
+   "noise": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 7
+   },
+   "jpeg q35": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 8
+   }
+  }
+ },
+ {
+  "image": "Copy-of-Positive-Negative-Paper_jpg.rf.c3c91567e313f0e43c430aa83e1e698a.jpg",
+  "gt": 4,
+  "found": 4,
+  "extra": 0,
+  "correct": 4,
+  "borderline": 0,
+  "wrong": 0,
+  "iou50": 4,
+  "conditions": {
+   "clean": {
+    "gt": 4,
+    "found": 4,
+    "extra": 0,
+    "correct": 4,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 4
+   },
+   "dim": {
+    "gt": 4,
+    "found": 4,
+    "extra": 0,
+    "correct": 4,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 4
+   },
+   "bright": {
+    "gt": 4,
+    "found": 4,
+    "extra": 0,
+    "correct": 4,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 4
+   },
+   "overexposed (retake)": {
+    "gt": 4,
+    "found": 4,
+    "extra": 0,
+    "correct": 4,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 4
+   },
+   "warm (tungsten)": {
+    "gt": 4,
+    "found": 4,
+    "extra": 0,
+    "correct": 4,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 4
+   },
+   "cool (daylight)": {
+    "gt": 4,
+    "found": 4,
+    "extra": 0,
+    "correct": 4,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 4
+   },
+   "uneven light": {
+    "gt": 4,
+    "found": 4,
+    "extra": 0,
+    "correct": 4,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 4
+   },
+   "shadow": {
+    "gt": 4,
+    "found": 4,
+    "extra": 0,
+    "correct": 4,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 4
+   },
+   "blur": {
+    "gt": 4,
+    "found": 2,
+    "extra": 0,
+    "correct": 2,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 2
+   },
+   "noise": {
+    "gt": 4,
+    "found": 0,
+    "extra": 0,
+    "correct": 0,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 0
+   },
+   "jpeg q35": {
+    "gt": 4,
+    "found": 2,
+    "extra": 0,
+    "correct": 2,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 2
+   }
+  }
+ },
+ {
+  "image": "ompA-Specificity-Paper_jpg.rf.2966c14adb189bd84fefb8ae9923b502.jpg",
+  "gt": 8,
+  "found": 8,
+  "extra": 0,
+  "correct": 8,
+  "borderline": 0,
+  "wrong": 0,
+  "iou50": 4,
+  "conditions": {
+   "clean": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 4
+   },
+   "dim": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 4
+   },
+   "bright": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 4
+   },
+   "overexposed (retake)": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 4
+   },
+   "warm (tungsten)": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 4
+   },
+   "cool (daylight)": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 4
+   },
+   "uneven light": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 4
+   },
+   "shadow": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 3
+   },
+   "blur": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 5
+   },
+   "noise": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 4
+   },
+   "jpeg q35": {
+    "gt": 8,
+    "found": 8,
+    "extra": 0,
+    "correct": 8,
+    "borderline": 0,
+    "wrong": 0,
+    "iou50": 4
+   }
+  }
+ }
+]
