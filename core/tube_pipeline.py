@@ -10,6 +10,7 @@ import cv2
 import numpy as np
 
 from core.preprocess import exposure_check, normalise, resize_longest
+from core.plot import intensity_plot, intensity_plot_grouped
 from core.tube_features import _saturated_core, _split_reflection
 
 WORK_LONGEST = 1600  # analyse at most this many px on the longest side (speed)
@@ -205,7 +206,7 @@ def analyze(rgb: np.ndarray, dye: str) -> dict:
         warnings.append("Tubes looked sideways, so the photo was rotated 90° for analysis.")
     if any(t["result"] == "borderline" for t in tubes):
         warnings.append("Some tubes are borderline — confirm by eye or repeat the reading.")
-    return {
+    out = {
         "ok": True, "dye": dye,
         "tubes": [{"index": i + 1, "box": t["box"], "result": t["result"], "margin": round(t["margin"], 2),
                    "rgb": [int(round(c)) for c in t["features"]["rgb"]],
@@ -221,3 +222,7 @@ def analyze(rgb: np.ndarray, dye: str) -> dict:
         "dye_check": "agrees" if len(other) < max(1, round(len(tubes) * 2 / 3)) else "disagrees",
         "overlay": render_overlay(colour_img, tubes),
     }
+    t = THRESHOLDS[dye]
+    out["plot"], out["plot_data"] = intensity_plot(dye, out["tubes"], t["threshold"], t["borderline"])
+    out["plot_grouped"] = intensity_plot_grouped(dye, out["tubes"], t["threshold"], t["borderline"])
+    return out

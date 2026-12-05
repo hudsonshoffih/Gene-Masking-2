@@ -25,7 +25,7 @@ python3 -m venv .venv
 Open http://localhost:8501, upload photos (JPG / PNG / HEIC) or pick a bundled example. For tubes, choose the dye in the sidebar.
 
 Tabs:
-* **Check a photo**: the result in plain words (test name, POSITIVE / NEGATIVE / UNCLEAR, colour seen, colour key), a marked photo, downloads, and a ✍️ feedback box that saves the photo and your verdict to `logs/` (this builds the real-world test set). Technical numbers are under *Advanced settings → Show technical details*.
+* **Check a photo**: the result in plain words (test name, POSITIVE / NEGATIVE / UNCLEAR, colour seen, colour key), a marked photo, a per-sample **colour chart** (value vs. threshold and unclear band), downloads, and a ✍️ feedback box that saves the photo and your verdict to `logs/` (this builds the real-world test set). Technical numbers are under *Advanced settings → Show technical details*.
 * **How to take a good photo**: photo tips and what each colour means.
 * **Testing tools**: stress test (one photo under 18 simulated lighting / zoom / angle conditions), accuracy numbers, how it works.
 
@@ -48,6 +48,7 @@ print(to_json(res))   # JSON-safe; res["result"]["overlay"] is an RGB numpy imag
 | `core/paper_pipeline.py` | Paper: YOLO disc detector (2 scales) + float-Lab a\* threshold |
 | `core/tube_pipeline.py` | Tube: liquid finder (reflection / shadow / wall rejection, auto-rotate) + per-dye rules |
 | `core/paper_legacy.py` | The original notebook pipeline, kept for comparison only |
+| `core/plot.py` | Per-sample colorimetric intensity plot (decision value vs. threshold) |
 | `core/augment.py` | Simulated phone conditions (used by tests and the Stress tab) |
 | `model/weights/disc_detector.pt` | Disc detector, retrained from the Roboflow labels in `model/` |
 | `data/tube/` | 39 unique tube reference crops (deduplicated from the Drive folders) |

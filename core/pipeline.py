@@ -71,7 +71,7 @@ def to_json(result: dict) -> dict:
     """Strip images / numpy types for logging or an API response."""
     def clean(o):
         if isinstance(o, dict):
-            return {k: clean(v) for k, v in o.items() if k not in ("overlay", "mask", "color_mask")}
+            return {k: clean(v) for k, v in o.items() if k not in ("overlay", "plot", "plot_grouped", "mask", "color_mask")}
         if isinstance(o, (list, tuple)):
             return [clean(v) for v in o]
         if isinstance(o, (np.floating, np.integer)):

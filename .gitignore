@@ -29,3 +29,6 @@ logs/
 # generated YOLO dataset (rebuilt by scripts/train_disc_detector.py) are local only
 data/raw/
 data/paper_yolo/
+
+# Streamlit agent skills (environment-specific symlinks)
+.agents/

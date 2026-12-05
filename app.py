@@ -254,10 +254,10 @@ with tab_check:
                 st.markdown(f"<table style='border:none'>{rows_html}</table>", unsafe_allow_html=True)
 
             st.write("")
-            d1, d2 = st.columns(2)
+            d1, d3 = st.columns(2)
             d1.download_button("⬇ Marked photo", png_bytes(r["overlay"]), file_name=f"{Path(name).stem}_result.png",
                                mime="image/png", key=f"png{idx}", width="stretch")
-            d2.download_button("⬇ Result file", json.dumps(to_json(res), indent=1),
+            d3.download_button("⬇ Result file", json.dumps(to_json(res), indent=1),
                                file_name=f"{Path(name).stem}_result.json", mime="application/json",
                                key=f"json{idx}", width="stretch")
             with st.expander("✍️ Is this result right? Tell us (helps testing)"):
@@ -277,6 +277,25 @@ with tab_check:
                 st.caption("Each box shows what the app read. Green = positive, red = negative, orange = unclear."
                            if fmt == "tube" else
                            "Blue ring = positive, purple ring = negative, orange = unclear.")
+
+        with st.expander(f"📈 Intensity plot: how strong each {noun.lower()}'s colour change is", expanded=True):
+            style = st.segmented_control(
+                "Plot style", ["Grouped (positives first)", "Photo order"], default="Grouped (positives first)", required=True,
+                key=f"plotstyle{idx}", label_visibility="collapsed")
+            grouped = style != "Photo order"
+            chart = r["plot_grouped"] if grouped else r["plot"]
+            st.image(chart, width=760, alt=f"Intensity plot of each {noun.lower()}'s colour value against the threshold")
+            if grouped:
+                st.caption(f"{noun}s are sorted: positives first, then negatives (dashed grey line between groups). "
+                           f"The number in brackets under each point is the {noun.lower()} number on the marked photo. "
+                           f"The red line is the fixed threshold; the hatched band is the unclear zone.")
+            else:
+                st.caption(f"Each dot is one {noun.lower()} in photo order (numbers match the marked photo). Dots in "
+                           f"the green area are positive, dots in the red area are negative, dots in the orange band "
+                           f"are unclear. The further a dot is from the dashed line, the clearer the result.")
+            st.download_button("⬇ Download this plot", png_bytes(chart),
+                               file_name=f"{Path(name).stem}_intensity_{'grouped' if grouped else 'order'}.png",
+                               mime="image/png", key=f"plot{idx}")
 
         if show_details:
             with st.expander("Technical details"):

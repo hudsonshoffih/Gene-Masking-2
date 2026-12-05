@@ -20,6 +20,7 @@ import cv2
 import numpy as np
 
 from core.paper_features import disc_features
+from core.plot import intensity_plot, intensity_plot_grouped
 from core.preprocess import exposure_check, normalise, resize_longest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -146,7 +147,7 @@ def analyze(rgb: np.ndarray, expected_discs: int | None = 8) -> dict:
         warnings.append(f"Detected {len(discs)} discs, expected {expected_discs}. Check the overlay.")
     if any(d["result"] == "borderline" for d in discs):
         warnings.append("Some discs are borderline (colour between blue and violet). Confirm by eye.")
-    return {
+    out = {
         "ok": True,
         "discs": [{"index": i + 1, "box": [round(v, 1) for v in d["box"]], "result": d["result"],
                    "a_star": round(d["a_star"], 2), "b_star": round(d["b_star"], 2), "L": round(d["L"], 1),
@@ -160,3 +161,6 @@ def analyze(rgb: np.ndarray, expected_discs: int | None = 8) -> dict:
         "threshold": {"feature": "a* (float Lab, after flat-field + white balance)",
                       "value": A_THRESHOLD, "borderline": BORDERLINE},
     }
+    out["plot"], out["plot_data"] = intensity_plot("paper", out["discs"], A_THRESHOLD, BORDERLINE)
+    out["plot_grouped"] = intensity_plot_grouped("paper", out["discs"], A_THRESHOLD, BORDERLINE)
+    return out
